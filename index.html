@@ -1,0 +1,918 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Retora Message Library</title>
+  <link rel="icon" href="data:,">
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f7f8fa;
+      --panel: #ffffff;
+      --panel-soft: #eef3f0;
+      --text: #172026;
+      --muted: #5d6972;
+      --line: #d9e0e4;
+      --accent: #006d77;
+      --accent-dark: #00515a;
+      --accent-soft: #dceff0;
+      --warn-soft: #fff0d8;
+      --shadow: 0 18px 45px rgba(23, 32, 38, 0.18);
+      --radius: 8px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    button,
+    input,
+    select {
+      font: inherit;
+    }
+
+    button {
+      cursor: pointer;
+    }
+
+    .shell {
+      width: min(1180px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 28px 0 48px;
+    }
+
+    .topbar {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 20px;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(1.8rem, 3vw, 2.5rem);
+      line-height: 1.1;
+      letter-spacing: 0;
+    }
+
+    .lede {
+      margin: 8px 0 0;
+      max-width: 700px;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    .summary {
+      display: grid;
+      min-width: 175px;
+      gap: 2px;
+      padding: 14px 16px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--panel);
+      text-align: right;
+    }
+
+    .summary strong {
+      font-size: 1.45rem;
+      line-height: 1.1;
+    }
+
+    .summary span {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .controls {
+      display: grid;
+      grid-template-columns: minmax(220px, 1.4fr) repeat(4, minmax(145px, 1fr)) auto;
+      gap: 10px;
+      align-items: end;
+      padding: 14px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--panel);
+      position: sticky;
+      top: 0;
+      z-index: 5;
+    }
+
+    .field {
+      display: grid;
+      gap: 5px;
+      min-width: 0;
+    }
+
+    .field label {
+      color: var(--muted);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    input,
+    select {
+      width: 100%;
+      min-height: 40px;
+      border: 1px solid #c7d1d6;
+      border-radius: 6px;
+      background: #ffffff;
+      color: var(--text);
+      padding: 8px 10px;
+    }
+
+    input:focus,
+    select:focus,
+    button:focus-visible {
+      outline: 3px solid rgba(0, 109, 119, 0.22);
+      outline-offset: 2px;
+    }
+
+    .button {
+      min-height: 40px;
+      border: 1px solid #b7c4c9;
+      border-radius: 6px;
+      background: #ffffff;
+      color: var(--text);
+      padding: 8px 12px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .button:hover {
+      border-color: var(--accent);
+      color: var(--accent-dark);
+    }
+
+    .button.primary {
+      border-color: var(--accent);
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .button.primary:hover {
+      background: var(--accent-dark);
+      color: #ffffff;
+    }
+
+    .status {
+      min-height: 22px;
+      margin: 12px 2px 10px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .error {
+      margin-top: 16px;
+      padding: 14px 16px;
+      border: 1px solid #e5b15f;
+      border-radius: var(--radius);
+      background: var(--warn-soft);
+      color: #4e3310;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .card {
+      display: grid;
+      gap: 12px;
+      min-height: 230px;
+      padding: 16px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--panel);
+      text-align: left;
+      color: inherit;
+      transition: border-color 140ms ease, transform 140ms ease, box-shadow 140ms ease;
+    }
+
+    .card:hover {
+      border-color: var(--accent);
+      box-shadow: 0 10px 28px rgba(23, 32, 38, 0.10);
+      transform: translateY(-1px);
+    }
+
+    .card-header,
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .id {
+      width: 100%;
+      color: var(--muted);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.78rem;
+      overflow-wrap: anywhere;
+    }
+
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      min-height: 24px;
+      border: 1px solid #c9d5d9;
+      border-radius: 999px;
+      background: #f4f7f8;
+      color: #29363d;
+      padding: 2px 8px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .chip.quality-weak {
+      border-color: #dfc4a1;
+      background: #fff4e8;
+    }
+
+    .chip.quality-decent {
+      border-color: #b8cddb;
+      background: #edf6fb;
+    }
+
+    .chip.quality-strong {
+      border-color: #a9c8b2;
+      background: #edf8f0;
+    }
+
+    .message-text {
+      margin: 0;
+      font-size: 1rem;
+      color: #1e2a30;
+    }
+
+    .empty {
+      display: none;
+      padding: 34px 18px;
+      border: 1px dashed #b9c5ca;
+      border-radius: var(--radius);
+      background: var(--panel);
+      text-align: center;
+      color: var(--muted);
+    }
+
+    .empty.visible {
+      display: block;
+    }
+
+    .modal {
+      position: fixed;
+      inset: 0;
+      display: none;
+      align-items: stretch;
+      justify-content: flex-end;
+      z-index: 20;
+    }
+
+    .modal.open {
+      display: flex;
+    }
+
+    .backdrop {
+      position: absolute;
+      inset: 0;
+      background: rgba(23, 32, 38, 0.46);
+    }
+
+    .detail {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-rows: auto 1fr auto;
+      width: min(680px, 100%);
+      height: 100%;
+      background: var(--panel);
+      box-shadow: var(--shadow);
+    }
+
+    .detail-head,
+    .detail-foot {
+      padding: 16px 18px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .detail-foot {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      border-top: 1px solid var(--line);
+      border-bottom: 0;
+    }
+
+    .detail-title {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .detail-title h2 {
+      margin: 0;
+      font-size: 1.1rem;
+      line-height: 1.25;
+      overflow-wrap: anywhere;
+    }
+
+    .close {
+      width: 38px;
+      height: 38px;
+      border: 1px solid var(--line);
+      border-radius: 50%;
+      background: #ffffff;
+      color: var(--text);
+      font-size: 1.3rem;
+      line-height: 1;
+    }
+
+    .detail-body {
+      overflow: auto;
+      padding: 20px 18px 24px;
+    }
+
+    .detail-message {
+      margin: 0 0 20px;
+      padding: 16px;
+      border-left: 4px solid var(--accent);
+      background: var(--panel-soft);
+      font-size: 1.08rem;
+      line-height: 1.55;
+    }
+
+    .section {
+      margin-top: 20px;
+    }
+
+    .section h3 {
+      margin: 0 0 8px;
+      color: var(--muted);
+      font-size: 0.78rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .section p {
+      margin: 0;
+    }
+
+    .profile {
+      display: grid;
+      gap: 8px;
+    }
+
+    .bar-row {
+      display: grid;
+      grid-template-columns: 100px 1fr 32px;
+      gap: 10px;
+      align-items: center;
+      font-size: 0.9rem;
+    }
+
+    .bar-track {
+      height: 9px;
+      border-radius: 999px;
+      background: #e2e8eb;
+      overflow: hidden;
+    }
+
+    .bar-fill {
+      height: 100%;
+      border-radius: inherit;
+      background: var(--accent);
+    }
+
+    .copy-status {
+      color: var(--muted);
+      font-size: 0.86rem;
+      min-height: 20px;
+      align-self: center;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .nav-actions {
+      display: flex;
+      gap: 8px;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    @media (max-width: 980px) {
+      .controls {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 680px) {
+      .shell {
+        width: min(100% - 20px, 1180px);
+        padding-top: 18px;
+      }
+
+      .topbar {
+        display: grid;
+      }
+
+      .summary {
+        text-align: left;
+      }
+
+      .controls {
+        position: static;
+        grid-template-columns: 1fr;
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      .card {
+        min-height: 0;
+      }
+
+      .detail {
+        width: 100%;
+      }
+
+      .detail-foot {
+        display: grid;
+      }
+
+      .actions,
+      .nav-actions {
+        width: 100%;
+      }
+
+      .detail-foot .button {
+        flex: 1 1 auto;
+      }
+
+      .bar-row {
+        grid-template-columns: 86px 1fr 28px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div>
+        <h1>Retora Message Library</h1>
+        <p class="lede">Browse the political message stimulus library by topic, format, quality, and moral frame.</p>
+      </div>
+      <div class="summary" aria-live="polite">
+        <strong id="visibleCount">0</strong>
+        <span id="totalCount">messages loaded</span>
+      </div>
+    </header>
+
+    <section class="controls" aria-label="Message filters">
+      <div class="field">
+        <label for="search">Search</label>
+        <input id="search" type="search" autocomplete="off" placeholder="Search ID, text, or metadata">
+      </div>
+      <div class="field">
+        <label for="topicFilter">Topic</label>
+        <select id="topicFilter"></select>
+      </div>
+      <div class="field">
+        <label for="formatFilter">Format</label>
+        <select id="formatFilter"></select>
+      </div>
+      <div class="field">
+        <label for="qualityFilter">Quality</label>
+        <select id="qualityFilter"></select>
+      </div>
+      <div class="field">
+        <label for="frameFilter">Dominant frame</label>
+        <select id="frameFilter"></select>
+      </div>
+      <button id="resetFilters" class="button" type="button">Reset</button>
+    </section>
+
+    <div id="status" class="status" aria-live="polite">Loading message library...</div>
+    <div id="error" class="error" role="alert" hidden></div>
+    <section id="grid" class="grid" aria-label="Messages"></section>
+    <div id="empty" class="empty">No messages match the current filters.</div>
+  </main>
+
+  <section id="modal" class="modal" aria-labelledby="detailHeading" aria-modal="true" role="dialog">
+    <div id="backdrop" class="backdrop"></div>
+    <article class="detail">
+      <header class="detail-head">
+        <div class="detail-title">
+          <h2 id="detailHeading"></h2>
+          <button id="closeDetail" class="close" type="button" aria-label="Close detail view">&times;</button>
+        </div>
+        <div id="detailChips" class="chips"></div>
+      </header>
+      <div id="detailBody" class="detail-body"></div>
+      <footer class="detail-foot">
+        <div>
+          <div class="actions">
+            <button id="copyId" class="button" type="button">Copy ID</button>
+            <button id="copyText" class="button" type="button">Copy text</button>
+          </div>
+          <div id="copyStatus" class="copy-status" aria-live="polite"></div>
+        </div>
+        <div class="nav-actions">
+          <button id="prevMessage" class="button" type="button">Previous</button>
+          <button id="nextMessage" class="button primary" type="button">Next</button>
+        </div>
+      </footer>
+    </article>
+  </section>
+
+  <script>
+    const els = {
+      visibleCount: document.getElementById("visibleCount"),
+      totalCount: document.getElementById("totalCount"),
+      search: document.getElementById("search"),
+      topicFilter: document.getElementById("topicFilter"),
+      formatFilter: document.getElementById("formatFilter"),
+      qualityFilter: document.getElementById("qualityFilter"),
+      frameFilter: document.getElementById("frameFilter"),
+      resetFilters: document.getElementById("resetFilters"),
+      status: document.getElementById("status"),
+      error: document.getElementById("error"),
+      grid: document.getElementById("grid"),
+      empty: document.getElementById("empty"),
+      modal: document.getElementById("modal"),
+      backdrop: document.getElementById("backdrop"),
+      closeDetail: document.getElementById("closeDetail"),
+      detailHeading: document.getElementById("detailHeading"),
+      detailChips: document.getElementById("detailChips"),
+      detailBody: document.getElementById("detailBody"),
+      copyId: document.getElementById("copyId"),
+      copyText: document.getElementById("copyText"),
+      copyStatus: document.getElementById("copyStatus"),
+      prevMessage: document.getElementById("prevMessage"),
+      nextMessage: document.getElementById("nextMessage")
+    };
+
+    const state = {
+      messages: [],
+      filtered: [],
+      selectedId: null,
+      lastFocus: null
+    };
+
+    const filters = [
+      ["topic", els.topicFilter],
+      ["format", els.formatFilter],
+      ["quality_label", els.qualityFilter],
+      ["dominant_moral_frame", els.frameFilter]
+    ];
+
+    function labelize(value) {
+      return String(value || "")
+        .replace(/_/g, " ")
+        .replace(/\b\w/g, (letter) => letter.toUpperCase());
+    }
+
+    function setText(node, text) {
+      node.textContent = text == null || text === "" ? "Not specified" : String(text);
+    }
+
+    function makeChip(text, extraClass) {
+      const chip = document.createElement("span");
+      chip.className = extraClass ? `chip ${extraClass}` : "chip";
+      chip.textContent = text;
+      return chip;
+    }
+
+    function makeOption(value, label) {
+      const option = document.createElement("option");
+      option.value = value;
+      option.textContent = label;
+      return option;
+    }
+
+    function getUnique(field) {
+      return [...new Set(state.messages.map((message) => message[field]).filter(Boolean))].sort();
+    }
+
+    function populateFilters() {
+      filters.forEach(([field, select]) => {
+        select.replaceChildren(makeOption("", "All"));
+        getUnique(field).forEach((value) => {
+          select.appendChild(makeOption(value, labelize(value)));
+        });
+      });
+    }
+
+    function buildHaystack(message) {
+      return [
+        message.message_id,
+        message.topic,
+        message.format,
+        message.quality_label,
+        message.dominant_moral_frame,
+        ...(message.secondary_moral_frames || []),
+        message.content,
+        message.intended_position,
+        message.quality_rationale,
+        message.notes
+      ].join(" ").toLowerCase();
+    }
+
+    function applyFilters() {
+      const term = els.search.value.trim().toLowerCase();
+      state.filtered = state.messages.filter((message) => {
+        const matchesSelects = filters.every(([field, select]) => {
+          return !select.value || message[field] === select.value;
+        });
+        return matchesSelects && (!term || buildHaystack(message).includes(term));
+      });
+      renderGrid();
+      updateCounts();
+      if (state.selectedId && !state.filtered.some((message) => message.message_id === state.selectedId)) {
+        updateDetailNav();
+      }
+    }
+
+    function updateCounts() {
+      els.visibleCount.textContent = state.filtered.length.toLocaleString();
+      els.totalCount.textContent = `${state.messages.length.toLocaleString()} total messages`;
+      els.status.textContent = state.messages.length
+        ? `${state.filtered.length.toLocaleString()} of ${state.messages.length.toLocaleString()} messages shown.`
+        : "Loading message library...";
+      els.empty.classList.toggle("visible", state.messages.length > 0 && state.filtered.length === 0);
+    }
+
+    function renderGrid() {
+      const fragment = document.createDocumentFragment();
+      state.filtered.forEach((message) => {
+        const card = document.createElement("button");
+        card.type = "button";
+        card.className = "card";
+        card.dataset.messageId = message.message_id;
+
+        const header = document.createElement("div");
+        header.className = "card-header";
+        header.append(
+          makeChip(labelize(message.topic)),
+          makeChip(labelize(message.format)),
+          makeChip(labelize(message.quality_label), `quality-${message.quality_label}`),
+          makeChip(labelize(message.dominant_moral_frame))
+        );
+
+        const id = document.createElement("div");
+        id.className = "id";
+        id.textContent = message.message_id;
+
+        const text = document.createElement("p");
+        text.className = "message-text";
+        text.textContent = message.content;
+
+        card.append(header, id, text);
+        card.addEventListener("click", () => openDetail(message.message_id, true));
+        fragment.appendChild(card);
+      });
+      els.grid.replaceChildren(fragment);
+    }
+
+    function findMessage(id) {
+      return state.messages.find((message) => message.message_id === id);
+    }
+
+    function selectedSet() {
+      if (state.filtered.some((message) => message.message_id === state.selectedId)) {
+        return state.filtered;
+      }
+      return state.messages;
+    }
+
+    function openDetail(id, updateHash) {
+      const message = findMessage(id);
+      if (!message) return false;
+
+      state.selectedId = id;
+      state.lastFocus = document.activeElement;
+      renderDetail(message);
+      els.modal.classList.add("open");
+      document.body.style.overflow = "hidden";
+      els.closeDetail.focus();
+      if (updateHash && window.location.hash !== `#${encodeURIComponent(id)}`) {
+        history.pushState(null, "", `#${encodeURIComponent(id)}`);
+      }
+      return true;
+    }
+
+    function closeDetail(clearHash) {
+      els.modal.classList.remove("open");
+      document.body.style.overflow = "";
+      state.selectedId = null;
+      els.copyStatus.textContent = "";
+      if (clearHash && window.location.hash) {
+        history.pushState(null, "", `${window.location.pathname}${window.location.search}`);
+      }
+      if (state.lastFocus && typeof state.lastFocus.focus === "function") {
+        state.lastFocus.focus();
+      }
+    }
+
+    function renderDetail(message) {
+      els.detailHeading.textContent = message.message_id;
+      els.detailChips.replaceChildren(
+        makeChip(labelize(message.topic)),
+        makeChip(labelize(message.format)),
+        makeChip(labelize(message.quality_label), `quality-${message.quality_label}`),
+        makeChip(labelize(message.dominant_moral_frame))
+      );
+
+      const body = document.createDocumentFragment();
+      const messageText = document.createElement("p");
+      messageText.className = "detail-message";
+      messageText.textContent = message.content;
+      body.appendChild(messageText);
+
+      body.appendChild(detailSection("Secondary frames", (message.secondary_moral_frames || []).map(labelize).join(", ") || "None"));
+      body.appendChild(detailSection("Intended position", message.intended_position));
+      body.appendChild(detailSection("Quality rationale", message.quality_rationale));
+      body.appendChild(detailSection("Notes", message.notes));
+      body.appendChild(profileSection(message.expected_moral_profile || {}));
+
+      els.detailBody.replaceChildren(body);
+      updateDetailNav();
+    }
+
+    function detailSection(title, value) {
+      const section = document.createElement("section");
+      section.className = "section";
+      const heading = document.createElement("h3");
+      heading.textContent = title;
+      const paragraph = document.createElement("p");
+      setText(paragraph, value);
+      section.append(heading, paragraph);
+      return section;
+    }
+
+    function profileSection(profile) {
+      const section = document.createElement("section");
+      section.className = "section";
+      const heading = document.createElement("h3");
+      heading.textContent = "Expected moral profile";
+      const rows = document.createElement("div");
+      rows.className = "profile";
+
+      ["harm", "fairness", "belonging", "authority", "decency", "freedom"].forEach((frame) => {
+        const value = Number(profile[frame] || 0);
+        const row = document.createElement("div");
+        row.className = "bar-row";
+
+        const label = document.createElement("span");
+        label.textContent = labelize(frame);
+        const track = document.createElement("div");
+        track.className = "bar-track";
+        const fill = document.createElement("div");
+        fill.className = "bar-fill";
+        fill.style.width = `${Math.max(0, Math.min(7, value)) / 7 * 100}%`;
+        track.appendChild(fill);
+        const score = document.createElement("strong");
+        score.textContent = String(value);
+
+        row.append(label, track, score);
+        rows.appendChild(row);
+      });
+
+      section.append(heading, rows);
+      return section;
+    }
+
+    function updateDetailNav() {
+      const set = selectedSet();
+      const index = set.findIndex((message) => message.message_id === state.selectedId);
+      const hasSelection = index >= 0;
+      els.prevMessage.disabled = !hasSelection || set.length < 2;
+      els.nextMessage.disabled = !hasSelection || set.length < 2;
+      if (hasSelection) {
+        els.prevMessage.textContent = `Previous (${index + 1}/${set.length})`;
+        els.nextMessage.textContent = `Next (${index + 1}/${set.length})`;
+      } else {
+        els.prevMessage.textContent = "Previous";
+        els.nextMessage.textContent = "Next";
+      }
+    }
+
+    function moveDetail(offset) {
+      const set = selectedSet();
+      const index = set.findIndex((message) => message.message_id === state.selectedId);
+      if (index < 0 || set.length < 2) return;
+      const next = set[(index + offset + set.length) % set.length];
+      openDetail(next.message_id, true);
+    }
+
+    async function copyValue(value, label) {
+      try {
+        if (navigator.clipboard && window.isSecureContext) {
+          await navigator.clipboard.writeText(value);
+        } else {
+          const textarea = document.createElement("textarea");
+          textarea.value = value;
+          textarea.setAttribute("readonly", "");
+          textarea.style.position = "fixed";
+          textarea.style.opacity = "0";
+          document.body.appendChild(textarea);
+          textarea.select();
+          const copied = document.execCommand("copy");
+          textarea.remove();
+          if (!copied) throw new Error("copy command failed");
+        }
+        els.copyStatus.textContent = `${label} copied.`;
+      } catch (error) {
+        els.copyStatus.textContent = `Could not copy ${label.toLowerCase()}. Select it manually from the detail view.`;
+      }
+    }
+
+    function handleHash() {
+      const id = decodeURIComponent(window.location.hash.replace(/^#/, ""));
+      if (!id) {
+        if (els.modal.classList.contains("open")) closeDetail(false);
+        return;
+      }
+      if (!openDetail(id, false)) {
+        els.status.textContent = `No message found for ${id}.`;
+      }
+    }
+
+    async function loadMessages() {
+      try {
+        const response = await fetch("./message_library.json", { cache: "no-store" });
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        const data = await response.json();
+        if (!Array.isArray(data)) throw new Error("Expected an array of messages.");
+        state.messages = data;
+        state.filtered = data.slice();
+        populateFilters();
+        renderGrid();
+        updateCounts();
+        handleHash();
+      } catch (error) {
+        els.status.textContent = "";
+        els.error.hidden = false;
+        els.error.textContent = `Could not load message_library.json. Serve this folder through a local web server or GitHub Pages. Details: ${error.message}`;
+      }
+    }
+
+    els.search.addEventListener("input", applyFilters);
+    filters.forEach(([, select]) => select.addEventListener("change", applyFilters));
+    els.resetFilters.addEventListener("click", () => {
+      els.search.value = "";
+      filters.forEach(([, select]) => {
+        select.value = "";
+      });
+      applyFilters();
+    });
+
+    els.closeDetail.addEventListener("click", () => closeDetail(true));
+    els.backdrop.addEventListener("click", () => closeDetail(true));
+    els.prevMessage.addEventListener("click", () => moveDetail(-1));
+    els.nextMessage.addEventListener("click", () => moveDetail(1));
+    els.copyId.addEventListener("click", () => {
+      const message = findMessage(state.selectedId);
+      if (message) copyValue(message.message_id, "ID");
+    });
+    els.copyText.addEventListener("click", () => {
+      const message = findMessage(state.selectedId);
+      if (message) copyValue(message.content, "Text");
+    });
+    window.addEventListener("hashchange", handleHash);
+    document.addEventListener("keydown", (event) => {
+      if (!els.modal.classList.contains("open")) return;
+      if (event.key === "Escape") closeDetail(true);
+      if (event.key === "ArrowLeft") moveDetail(-1);
+      if (event.key === "ArrowRight") moveDetail(1);
+    });
+
+    loadMessages();
+  </script>
+</body>
+</html>

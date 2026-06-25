@@ -1,0 +1,4490 @@
+[
+  {
+    "message_id": "immigration_motto_harm_q1_v1",
+    "topic": "immigration",
+    "format": "motto",
+    "dominant_moral_frame": "harm",
+    "secondary_moral_frames": [
+      "authority"
+    ],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 1,
+    "content": "Migration policy should reduce suffering and help people through difficult journeys.",
+    "intended_position": "Supports humane migration policy and practical integration while recognizing coordination challenges.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 6,
+      "fairness": 3,
+      "belonging": 3,
+      "authority": 4,
+      "decency": 2,
+      "freedom": 2
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "immigration_motto_harm_q1_v2",
+    "topic": "immigration",
+    "format": "motto",
+    "dominant_moral_frame": "harm",
+    "secondary_moral_frames": [
+      "authority"
+    ],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 2,
+    "content": "A humane migration system should protect newcomers and support local communities.",
+    "intended_position": "Supports humane migration policy and practical integration while recognizing coordination challenges.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 5,
+      "fairness": 3,
+      "belonging": 3,
+      "authority": 5,
+      "decency": 2,
+      "freedom": 2
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "immigration_motto_harm_q2_v1",
+    "topic": "immigration",
+    "format": "motto",
+    "dominant_moral_frame": "harm",
+    "secondary_moral_frames": [
+      "authority"
+    ],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 1,
+    "content": "Clear routes and local support reduce danger for migrants and strain on towns.",
+    "intended_position": "Supports humane migration policy and practical integration while recognizing coordination challenges.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 6,
+      "fairness": 3,
+      "belonging": 3,
+      "authority": 5,
+      "decency": 2,
+      "freedom": 2
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "immigration_motto_harm_q2_v2",
+    "topic": "immigration",
+    "format": "motto",
+    "dominant_moral_frame": "harm",
+    "secondary_moral_frames": [
+      "authority"
+    ],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 2,
+    "content": "Timely decisions and basic support protect families while helping communities prepare.",
+    "intended_position": "Supports humane migration policy and practical integration while recognizing coordination challenges.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 6,
+      "fairness": 3,
+      "belonging": 3,
+      "authority": 4,
+      "decency": 2,
+      "freedom": 2
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "immigration_motto_harm_q3_v1",
+    "topic": "immigration",
+    "format": "motto",
+    "dominant_moral_frame": "harm",
+    "secondary_moral_frames": [
+      "authority"
+    ],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 1,
+    "content": "Faster decisions and safer routes protect families before confusion puts them at risk.",
+    "intended_position": "Supports humane migration policy and practical integration while recognizing coordination challenges.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 7,
+      "fairness": 3,
+      "belonging": 3,
+      "authority": 4,
+      "decency": 2,
+      "freedom": 2
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "immigration_motto_harm_q3_v2",
+    "topic": "immigration",
+    "format": "motto",
+    "dominant_moral_frame": "harm",
+    "secondary_moral_frames": [
+      "authority"
+    ],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 2,
+    "content": "Humane entry routes and planned services keep vulnerable people out of avoidable danger.",
+    "intended_position": "Supports humane migration policy and practical integration while recognizing coordination challenges.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 6,
+      "fairness": 3,
+      "belonging": 3,
+      "authority": 5,
+      "decency": 2,
+      "freedom": 2
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "immigration_motto_fairness_q1_v1",
+    "topic": "immigration",
+    "format": "motto",
+    "dominant_moral_frame": "fairness",
+    "secondary_moral_frames": [],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 1,
+    "content": "Migrants should have a fair chance to build a stable life.",
+    "intended_position": "Supports humane migration policy and practical integration while recognizing coordination challenges.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 6,
+      "belonging": 3,
+      "authority": 3,
+      "decency": 2,
+      "freedom": 2
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "immigration_motto_fairness_q1_v2",
+    "topic": "immigration",
+    "format": "motto",
+    "dominant_moral_frame": "fairness",
+    "secondary_moral_frames": [],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 2,
+    "content": "A fair migration system should treat people with basic respect.",
+    "intended_position": "Supports humane migration policy and practical integration while recognizing coordination challenges.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 5,
+      "belonging": 3,
+      "authority": 3,
+      "decency": 2,
+      "freedom": 2
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "immigration_motto_fairness_q2_v1",
+    "topic": "immigration",
+    "format": "motto",
+    "dominant_moral_frame": "fairness",
+    "secondary_moral_frames": [],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 1,
+    "content": "Equal rules should give newcomers clear duties, timely decisions, and respect.",
+    "intended_position": "Supports humane migration policy and practical integration while recognizing coordination challenges.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 6,
+      "belonging": 3,
+      "authority": 3,
+      "decency": 2,
+      "freedom": 2
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "immigration_motto_fairness_q2_v2",
+    "topic": "immigration",
+    "format": "motto",
+    "dominant_moral_frame": "fairness",
+    "secondary_moral_frames": [],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 2,
+    "content": "People who follow the process deserve clear expectations and timely answers.",
+    "intended_position": "Supports humane migration policy and practical integration while recognizing coordination challenges.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 6,
+      "belonging": 3,
+      "authority": 3,
+      "decency": 2,
+      "freedom": 2
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "immigration_motto_fairness_q3_v1",
+    "topic": "immigration",
+    "format": "motto",
+    "dominant_moral_frame": "fairness",
+    "secondary_moral_frames": [],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 1,
+    "content": "When newcomers follow the process, timely decisions and shared duties make fair treatment visible.",
+    "intended_position": "Supports humane migration policy and practical integration while recognizing coordination challenges.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 7,
+      "belonging": 3,
+      "authority": 3,
+      "decency": 2,
+      "freedom": 2
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "immigration_motto_fairness_q3_v2",
+    "topic": "immigration",
+    "format": "motto",
+    "dominant_moral_frame": "fairness",
+    "secondary_moral_frames": [],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 2,
+    "content": "A fair system asks newcomers to contribute and gives them real tools to do so.",
+    "intended_position": "Supports humane migration policy and practical integration while recognizing coordination challenges.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 6,
+      "belonging": 3,
+      "authority": 3,
+      "decency": 2,
+      "freedom": 2
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "immigration_motto_belonging_q1_v1",
+    "topic": "immigration",
+    "format": "motto",
+    "dominant_moral_frame": "belonging",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 1,
+    "content": "Newcomers and neighbours should feel part of the same community.",
+    "intended_position": "Supports humane migration policy and practical integration while recognizing coordination challenges.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 4,
+      "belonging": 6,
+      "authority": 4,
+      "decency": 2,
+      "freedom": 2
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "immigration_motto_belonging_q1_v2",
+    "topic": "immigration",
+    "format": "motto",
+    "dominant_moral_frame": "belonging",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 2,
+    "content": "Integration works best when people feel connected to local life.",
+    "intended_position": "Supports humane migration policy and practical integration while recognizing coordination challenges.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 5,
+      "belonging": 5,
+      "authority": 4,
+      "decency": 2,
+      "freedom": 2
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "immigration_motto_belonging_q2_v1",
+    "topic": "immigration",
+    "format": "motto",
+    "dominant_moral_frame": "belonging",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 1,
+    "content": "Language support and local contact help newcomers join everyday community life.",
+    "intended_position": "Supports humane migration policy and practical integration while recognizing coordination challenges.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 5,
+      "belonging": 6,
+      "authority": 4,
+      "decency": 2,
+      "freedom": 2
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "immigration_motto_belonging_q2_v2",
+    "topic": "immigration",
+    "format": "motto",
+    "dominant_moral_frame": "belonging",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 2,
+    "content": "Shared schools, work, and neighbourhood projects help people meet as neighbours.",
+    "intended_position": "Supports humane migration policy and practical integration while recognizing coordination challenges.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 4,
+      "belonging": 6,
+      "authority": 4,
+      "decency": 2,
+      "freedom": 2
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "immigration_motto_belonging_q3_v1",
+    "topic": "immigration",
+    "format": "motto",
+    "dominant_moral_frame": "belonging",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 1,
+    "content": "Work, language, and neighbour contact turn new arrivals into active members of one community.",
+    "intended_position": "Supports humane migration policy and practical integration while recognizing coordination challenges.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 4,
+      "belonging": 7,
+      "authority": 4,
+      "decency": 2,
+      "freedom": 2
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "immigration_motto_belonging_q3_v2",
+    "topic": "immigration",
+    "format": "motto",
+    "dominant_moral_frame": "belonging",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 2,
+    "content": "Integration succeeds when newcomers are invited to contribute, not left beside public life.",
+    "intended_position": "Supports humane migration policy and practical integration while recognizing coordination challenges.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 5,
+      "belonging": 6,
+      "authority": 4,
+      "decency": 2,
+      "freedom": 2
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "immigration_motto_authority_q1_v1",
+    "topic": "immigration",
+    "format": "motto",
+    "dominant_moral_frame": "authority",
+    "secondary_moral_frames": [
+      "harm"
+    ],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 1,
+    "content": "Migration works better when rules are clear and services are organized.",
+    "intended_position": "Supports humane migration policy and practical integration while recognizing coordination challenges.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 4,
+      "fairness": 3,
+      "belonging": 3,
+      "authority": 6,
+      "decency": 2,
+      "freedom": 2
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "immigration_motto_authority_q1_v2",
+    "topic": "immigration",
+    "format": "motto",
+    "dominant_moral_frame": "authority",
+    "secondary_moral_frames": [
+      "harm"
+    ],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 2,
+    "content": "A managed migration system helps reduce confusion for everyone involved.",
+    "intended_position": "Supports humane migration policy and practical integration while recognizing coordination challenges.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 5,
+      "fairness": 3,
+      "belonging": 3,
+      "authority": 5,
+      "decency": 2,
+      "freedom": 2
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "immigration_motto_authority_q2_v1",
+    "topic": "immigration",
+    "format": "motto",
+    "dominant_moral_frame": "authority",
+    "secondary_moral_frames": [
+      "harm"
+    ],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 1,
+    "content": "Clear rules and timely decisions help families and local services plan.",
+    "intended_position": "Supports humane migration policy and practical integration while recognizing coordination challenges.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 5,
+      "fairness": 3,
+      "belonging": 3,
+      "authority": 6,
+      "decency": 2,
+      "freedom": 2
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "immigration_motto_authority_q2_v2",
+    "topic": "immigration",
+    "format": "motto",
+    "dominant_moral_frame": "authority",
+    "secondary_moral_frames": [
+      "harm"
+    ],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 2,
+    "content": "Orderly routes and consistent decisions make humane migration easier to sustain.",
+    "intended_position": "Supports humane migration policy and practical integration while recognizing coordination challenges.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 4,
+      "fairness": 3,
+      "belonging": 3,
+      "authority": 6,
+      "decency": 2,
+      "freedom": 2
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "immigration_motto_authority_q3_v1",
+    "topic": "immigration",
+    "format": "motto",
+    "dominant_moral_frame": "authority",
+    "secondary_moral_frames": [
+      "harm"
+    ],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 1,
+    "content": "A humane system needs published routes, firm timelines, and support councils can prepare for.",
+    "intended_position": "Supports humane migration policy and practical integration while recognizing coordination challenges.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 4,
+      "fairness": 3,
+      "belonging": 3,
+      "authority": 7,
+      "decency": 2,
+      "freedom": 2
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "immigration_motto_authority_q3_v2",
+    "topic": "immigration",
+    "format": "motto",
+    "dominant_moral_frame": "authority",
+    "secondary_moral_frames": [
+      "harm"
+    ],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 2,
+    "content": "Good rules make migration safer, more orderly, and easier for communities to manage.",
+    "intended_position": "Supports humane migration policy and practical integration while recognizing coordination challenges.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 5,
+      "fairness": 3,
+      "belonging": 3,
+      "authority": 6,
+      "decency": 2,
+      "freedom": 2
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "immigration_pitch_harm_q1_v1",
+    "topic": "immigration",
+    "format": "pitch",
+    "dominant_moral_frame": "harm",
+    "secondary_moral_frames": [
+      "authority"
+    ],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 1,
+    "content": "Migration policy should be more humane. Many people face difficult journeys and stressful decisions. A kinder system would help reduce suffering and make the process easier to manage.",
+    "intended_position": "Supports humane migration policy and practical integration while recognizing coordination challenges.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 6,
+      "fairness": 3,
+      "belonging": 3,
+      "authority": 4,
+      "decency": 2,
+      "freedom": 2
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "immigration_pitch_harm_q1_v2",
+    "topic": "immigration",
+    "format": "pitch",
+    "dominant_moral_frame": "harm",
+    "secondary_moral_frames": [
+      "authority"
+    ],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 2,
+    "content": "Newcomers often arrive after difficult experiences. Local communities can also feel pressure when support is unclear. A humane system should protect people and give communities basic support.",
+    "intended_position": "Supports humane migration policy and practical integration while recognizing coordination challenges.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 5,
+      "fairness": 3,
+      "belonging": 3,
+      "authority": 5,
+      "decency": 2,
+      "freedom": 2
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "immigration_pitch_harm_q2_v1",
+    "topic": "immigration",
+    "format": "pitch",
+    "dominant_moral_frame": "harm",
+    "secondary_moral_frames": [
+      "authority"
+    ],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 1,
+    "content": "A humane migration policy can reduce avoidable suffering without ignoring local capacity. Clear routes, timely decisions, and early support help people settle safely. Communities also benefit when services can prepare instead of reacting late.",
+    "intended_position": "Supports humane migration policy and practical integration while recognizing coordination challenges.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 6,
+      "fairness": 3,
+      "belonging": 3,
+      "authority": 5,
+      "decency": 2,
+      "freedom": 2
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "immigration_pitch_harm_q2_v2",
+    "topic": "immigration",
+    "format": "pitch",
+    "dominant_moral_frame": "harm",
+    "secondary_moral_frames": [
+      "authority"
+    ],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 2,
+    "content": "Poorly managed migration leaves families anxious and towns under pressure. Better coordination can protect newcomers while giving schools, housing, and clinics time to plan. A practical, humane system reduces risk on both sides.",
+    "intended_position": "Supports humane migration policy and practical integration while recognizing coordination challenges.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 6,
+      "fairness": 3,
+      "belonging": 3,
+      "authority": 4,
+      "decency": 2,
+      "freedom": 2
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "immigration_pitch_harm_q3_v1",
+    "topic": "immigration",
+    "format": "pitch",
+    "dominant_moral_frame": "harm",
+    "secondary_moral_frames": [
+      "authority"
+    ],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 1,
+    "content": "A migration system is judged by what happens to people under pressure. Published routes, prompt decisions, and early integration support keep families away from confusion and exploitation. They also let local services prepare before small strains become crises.",
+    "intended_position": "Supports humane migration policy and practical integration while recognizing coordination challenges.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 7,
+      "fairness": 3,
+      "belonging": 3,
+      "authority": 4,
+      "decency": 2,
+      "freedom": 2
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "immigration_pitch_harm_q3_v2",
+    "topic": "immigration",
+    "format": "pitch",
+    "dominant_moral_frame": "harm",
+    "secondary_moral_frames": [
+      "authority"
+    ],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 2,
+    "content": "People seeking safety should not be pushed into uncertainty while councils improvise support at the last minute. Humane routes, reliable timelines, and planned local funding protect vulnerable families and reduce pressure on neighbourhoods. That is a practical way to prevent avoidable suffering.",
+    "intended_position": "Supports humane migration policy and practical integration while recognizing coordination challenges.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 7,
+      "fairness": 3,
+      "belonging": 3,
+      "authority": 5,
+      "decency": 2,
+      "freedom": 2
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "immigration_pitch_fairness_q1_v1",
+    "topic": "immigration",
+    "format": "pitch",
+    "dominant_moral_frame": "fairness",
+    "secondary_moral_frames": [],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 1,
+    "content": "Migration should be handled in a fairer way. People deserve a real chance when they follow the process. Local residents should also feel that the system is treating their community properly.",
+    "intended_position": "Supports humane migration policy and practical integration while recognizing coordination challenges.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 6,
+      "belonging": 3,
+      "authority": 3,
+      "decency": 2,
+      "freedom": 2
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "immigration_pitch_fairness_q1_v2",
+    "topic": "immigration",
+    "format": "pitch",
+    "dominant_moral_frame": "fairness",
+    "secondary_moral_frames": [],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 2,
+    "content": "It is important to treat migrants with basic respect. Communities also need fair support when new people arrive. Policy should try to balance both needs in a reasonable way.",
+    "intended_position": "Supports humane migration policy and practical integration while recognizing coordination challenges.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 5,
+      "belonging": 3,
+      "authority": 3,
+      "decency": 2,
+      "freedom": 2
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "immigration_pitch_fairness_q2_v1",
+    "topic": "immigration",
+    "format": "pitch",
+    "dominant_moral_frame": "fairness",
+    "secondary_moral_frames": [],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 1,
+    "content": "A fair migration policy combines rights with responsibilities. Newcomers need timely decisions and clear expectations, while local communities need resources for schools, housing, and services. That balance helps people contribute instead of being left aside.",
+    "intended_position": "Supports humane migration policy and practical integration while recognizing coordination challenges.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 6,
+      "belonging": 3,
+      "authority": 3,
+      "decency": 2,
+      "freedom": 2
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "immigration_pitch_fairness_q2_v2",
+    "topic": "immigration",
+    "format": "pitch",
+    "dominant_moral_frame": "fairness",
+    "secondary_moral_frames": [],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 2,
+    "content": "People who follow the process should not be trapped in uncertainty. Local residents should not carry integration costs alone either. Fair policy means clear duties, equal respect, and support where pressure is real.",
+    "intended_position": "Supports humane migration policy and practical integration while recognizing coordination challenges.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 6,
+      "belonging": 3,
+      "authority": 3,
+      "decency": 2,
+      "freedom": 2
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "immigration_pitch_fairness_q3_v1",
+    "topic": "immigration",
+    "format": "pitch",
+    "dominant_moral_frame": "fairness",
+    "secondary_moral_frames": [],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 1,
+    "content": "Fair treatment is more than a welcoming phrase. It means clear duties for newcomers, timely decisions from the state, and support for the neighbourhoods doing the daily work of integration. That balance gives everyone a visible stake in the same process.",
+    "intended_position": "Supports humane migration policy and practical integration while recognizing coordination challenges.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 7,
+      "belonging": 3,
+      "authority": 3,
+      "decency": 2,
+      "freedom": 2
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "immigration_pitch_fairness_q3_v2",
+    "topic": "immigration",
+    "format": "pitch",
+    "dominant_moral_frame": "fairness",
+    "secondary_moral_frames": [],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 2,
+    "content": "A credible migration system should not punish patience or hide costs in a few districts. It should give newcomers language and work routes, while funding the schools and services that receive them. Fair treatment becomes real when duties and support move together.",
+    "intended_position": "Supports humane migration policy and practical integration while recognizing coordination challenges.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 7,
+      "belonging": 3,
+      "authority": 3,
+      "decency": 2,
+      "freedom": 2
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "immigration_pitch_belonging_q1_v1",
+    "topic": "immigration",
+    "format": "pitch",
+    "dominant_moral_frame": "belonging",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 1,
+    "content": "Migration is easier when people feel part of the community. Newcomers should be encouraged to join in local life. Neighbours should also feel that integration is something they share.",
+    "intended_position": "Supports humane migration policy and practical integration while recognizing coordination challenges.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 4,
+      "belonging": 6,
+      "authority": 4,
+      "decency": 2,
+      "freedom": 2
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "immigration_pitch_belonging_q1_v2",
+    "topic": "immigration",
+    "format": "pitch",
+    "dominant_moral_frame": "belonging",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 2,
+    "content": "Integration should bring people together. If newcomers and local residents rarely meet, trust becomes harder. A more welcoming approach can help people feel included.",
+    "intended_position": "Supports humane migration policy and practical integration while recognizing coordination challenges.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 5,
+      "belonging": 5,
+      "authority": 4,
+      "decency": 2,
+      "freedom": 2
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "immigration_pitch_belonging_q2_v1",
+    "topic": "immigration",
+    "format": "pitch",
+    "dominant_moral_frame": "belonging",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 1,
+    "content": "Humane migration policy should help newcomers become active members of local life. Language learning, work, and community contact all matter. When people are invited to contribute, integration feels less like a burden and more like a shared project.",
+    "intended_position": "Supports humane migration policy and practical integration while recognizing coordination challenges.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 5,
+      "belonging": 6,
+      "authority": 4,
+      "decency": 2,
+      "freedom": 2
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "immigration_pitch_belonging_q2_v2",
+    "topic": "immigration",
+    "format": "pitch",
+    "dominant_moral_frame": "belonging",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 2,
+    "content": "Communities are healthier when newcomers are not left on the edge. Practical support helps them learn the language, find work, and take part locally. That also helps neighbours see new arrivals in everyday roles.",
+    "intended_position": "Supports humane migration policy and practical integration while recognizing coordination challenges.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 4,
+      "belonging": 6,
+      "authority": 4,
+      "decency": 2,
+      "freedom": 2
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "immigration_pitch_belonging_q3_v1",
+    "topic": "immigration",
+    "format": "pitch",
+    "dominant_moral_frame": "belonging",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 1,
+    "content": "Integration works best when people stop living parallel lives. Language classes, work routes, and local meeting places help new arrivals become neighbours, coworkers, and parents at the school gate. A humane policy can build one shared community from the start.",
+    "intended_position": "Supports humane migration policy and practical integration while recognizing coordination challenges.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 4,
+      "belonging": 7,
+      "authority": 4,
+      "decency": 2,
+      "freedom": 2
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "immigration_pitch_belonging_q3_v2",
+    "topic": "immigration",
+    "format": "pitch",
+    "dominant_moral_frame": "belonging",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 2,
+    "content": "A country is steadier when new arrivals are welcomed into its common life with clear expectations. Practical support should connect people quickly to language, work, and local networks. That turns migration from separation into participation.",
+    "intended_position": "Supports humane migration policy and practical integration while recognizing coordination challenges.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 5,
+      "belonging": 7,
+      "authority": 4,
+      "decency": 2,
+      "freedom": 2
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "immigration_pitch_authority_q1_v1",
+    "topic": "immigration",
+    "format": "pitch",
+    "dominant_moral_frame": "authority",
+    "secondary_moral_frames": [
+      "harm"
+    ],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 1,
+    "content": "Migration needs rules that people can understand. Without clear rules, the system can feel messy and frustrating. A humane policy should also be organized enough to work.",
+    "intended_position": "Supports humane migration policy and practical integration while recognizing coordination challenges.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 4,
+      "fairness": 3,
+      "belonging": 3,
+      "authority": 6,
+      "decency": 2,
+      "freedom": 2
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "immigration_pitch_authority_q1_v2",
+    "topic": "immigration",
+    "format": "pitch",
+    "dominant_moral_frame": "authority",
+    "secondary_moral_frames": [
+      "harm"
+    ],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 2,
+    "content": "People need to know how migration decisions are made. Local services also need some warning when new arrivals come. Clearer management would help the system feel more stable.",
+    "intended_position": "Supports humane migration policy and practical integration while recognizing coordination challenges.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 5,
+      "fairness": 3,
+      "belonging": 3,
+      "authority": 5,
+      "decency": 2,
+      "freedom": 2
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "immigration_pitch_authority_q2_v1",
+    "topic": "immigration",
+    "format": "pitch",
+    "dominant_moral_frame": "authority",
+    "secondary_moral_frames": [
+      "harm"
+    ],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 1,
+    "content": "Humane migration policy depends on clear rules and reliable administration. Timely decisions reduce confusion for applicants and pressure on local services. A well-managed system can be compassionate without feeling improvised.",
+    "intended_position": "Supports humane migration policy and practical integration while recognizing coordination challenges.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 5,
+      "fairness": 3,
+      "belonging": 3,
+      "authority": 6,
+      "decency": 2,
+      "freedom": 2
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "immigration_pitch_authority_q2_v2",
+    "topic": "immigration",
+    "format": "pitch",
+    "dominant_moral_frame": "authority",
+    "secondary_moral_frames": [
+      "harm"
+    ],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 2,
+    "content": "People trust migration policy more when the process is consistent. Clear routes, realistic timelines, and planned local support help prevent disorder. That structure makes humane treatment easier to sustain.",
+    "intended_position": "Supports humane migration policy and practical integration while recognizing coordination challenges.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 4,
+      "fairness": 3,
+      "belonging": 3,
+      "authority": 6,
+      "decency": 2,
+      "freedom": 2
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "immigration_pitch_authority_q3_v1",
+    "topic": "immigration",
+    "format": "pitch",
+    "dominant_moral_frame": "authority",
+    "secondary_moral_frames": [
+      "harm"
+    ],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 1,
+    "content": "A humane migration system should also be a well-run system. Published routes, firm timelines, and predictable local funding help families know where they stand and help towns prepare. Order is not the opposite of compassion; it is what makes compassion workable.",
+    "intended_position": "Supports humane migration policy and practical integration while recognizing coordination challenges.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 4,
+      "fairness": 3,
+      "belonging": 3,
+      "authority": 7,
+      "decency": 2,
+      "freedom": 2
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "immigration_pitch_authority_q3_v2",
+    "topic": "immigration",
+    "format": "pitch",
+    "dominant_moral_frame": "authority",
+    "secondary_moral_frames": [
+      "harm"
+    ],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 2,
+    "content": "When migration policy is vague, applicants wait, services scramble, and public trust falls. A managed system with clear duties and reliable decisions can protect people while keeping local life stable. Humane policy needs competent administration.",
+    "intended_position": "Supports humane migration policy and practical integration while recognizing coordination challenges.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 5,
+      "fairness": 3,
+      "belonging": 3,
+      "authority": 7,
+      "decency": 2,
+      "freedom": 2
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "taxation_and_redistribution_motto_fairness_q1_v1",
+    "topic": "taxation_and_redistribution",
+    "format": "motto",
+    "dominant_moral_frame": "fairness",
+    "secondary_moral_frames": [
+      "harm"
+    ],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 1,
+    "content": "People with more money should contribute more to shared services.",
+    "intended_position": "Supports progressive taxation and stronger public investment.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 4,
+      "fairness": 6,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "taxation_and_redistribution_motto_fairness_q1_v2",
+    "topic": "taxation_and_redistribution",
+    "format": "motto",
+    "dominant_moral_frame": "fairness",
+    "secondary_moral_frames": [
+      "harm"
+    ],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 2,
+    "content": "A fair tax system should ask more from those doing very well.",
+    "intended_position": "Supports progressive taxation and stronger public investment.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 5,
+      "fairness": 5,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "taxation_and_redistribution_motto_fairness_q2_v1",
+    "topic": "taxation_and_redistribution",
+    "format": "motto",
+    "dominant_moral_frame": "fairness",
+    "secondary_moral_frames": [
+      "harm"
+    ],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 1,
+    "content": "Progressive taxes ask more from those most able to pay and fund shared services.",
+    "intended_position": "Supports progressive taxation and stronger public investment.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 5,
+      "fairness": 6,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "taxation_and_redistribution_motto_fairness_q2_v2",
+    "topic": "taxation_and_redistribution",
+    "format": "motto",
+    "dominant_moral_frame": "fairness",
+    "secondary_moral_frames": [
+      "harm"
+    ],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 2,
+    "content": "Public investment should be paid for according to real ability to contribute.",
+    "intended_position": "Supports progressive taxation and stronger public investment.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 4,
+      "fairness": 6,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "taxation_and_redistribution_motto_fairness_q3_v1",
+    "topic": "taxation_and_redistribution",
+    "format": "motto",
+    "dominant_moral_frame": "fairness",
+    "secondary_moral_frames": [
+      "harm"
+    ],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 1,
+    "content": "Large fortunes built on public roads, schools, and courts should help keep them open to all.",
+    "intended_position": "Supports progressive taxation and stronger public investment.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 4,
+      "fairness": 7,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "taxation_and_redistribution_motto_fairness_q3_v2",
+    "topic": "taxation_and_redistribution",
+    "format": "motto",
+    "dominant_moral_frame": "fairness",
+    "secondary_moral_frames": [
+      "harm"
+    ],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 2,
+    "content": "A fair economy asks great wealth to support the foundations that made success possible.",
+    "intended_position": "Supports progressive taxation and stronger public investment.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 5,
+      "fairness": 6,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "taxation_and_redistribution_motto_harm_q1_v1",
+    "topic": "taxation_and_redistribution",
+    "format": "motto",
+    "dominant_moral_frame": "harm",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 1,
+    "content": "Public services should reduce hardship for families under pressure.",
+    "intended_position": "Supports progressive taxation and stronger public investment.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 6,
+      "fairness": 4,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "taxation_and_redistribution_motto_harm_q1_v2",
+    "topic": "taxation_and_redistribution",
+    "format": "motto",
+    "dominant_moral_frame": "harm",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 2,
+    "content": "Taxes can help people when life becomes difficult or uncertain.",
+    "intended_position": "Supports progressive taxation and stronger public investment.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 5,
+      "fairness": 5,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "taxation_and_redistribution_motto_harm_q2_v1",
+    "topic": "taxation_and_redistribution",
+    "format": "motto",
+    "dominant_moral_frame": "harm",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 1,
+    "content": "Better-funded care, housing, and schools can stop setbacks from becoming crises.",
+    "intended_position": "Supports progressive taxation and stronger public investment.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 6,
+      "fairness": 5,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "taxation_and_redistribution_motto_harm_q2_v2",
+    "topic": "taxation_and_redistribution",
+    "format": "motto",
+    "dominant_moral_frame": "harm",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 2,
+    "content": "Public investment protects households before small problems become lasting damage.",
+    "intended_position": "Supports progressive taxation and stronger public investment.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 6,
+      "fairness": 4,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "taxation_and_redistribution_motto_harm_q3_v1",
+    "topic": "taxation_and_redistribution",
+    "format": "motto",
+    "dominant_moral_frame": "harm",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 1,
+    "content": "One illness, rent rise, or job loss should not push a family into crisis.",
+    "intended_position": "Supports progressive taxation and stronger public investment.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 7,
+      "fairness": 4,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "taxation_and_redistribution_motto_harm_q3_v2",
+    "topic": "taxation_and_redistribution",
+    "format": "motto",
+    "dominant_moral_frame": "harm",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 2,
+    "content": "A stronger safety net catches people early, before setbacks become permanent damage.",
+    "intended_position": "Supports progressive taxation and stronger public investment.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 6,
+      "fairness": 5,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "taxation_and_redistribution_motto_authority_q1_v1",
+    "topic": "taxation_and_redistribution",
+    "format": "motto",
+    "dominant_moral_frame": "authority",
+    "secondary_moral_frames": [],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 1,
+    "content": "A good tax system needs clear rules and careful spending.",
+    "intended_position": "Supports progressive taxation and stronger public investment.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 6,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "taxation_and_redistribution_motto_authority_q1_v2",
+    "topic": "taxation_and_redistribution",
+    "format": "motto",
+    "dominant_moral_frame": "authority",
+    "secondary_moral_frames": [],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 2,
+    "content": "Public money should be handled properly, with clear rules and plans.",
+    "intended_position": "Supports progressive taxation and stronger public investment.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 5,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "taxation_and_redistribution_motto_authority_q2_v1",
+    "topic": "taxation_and_redistribution",
+    "format": "motto",
+    "dominant_moral_frame": "authority",
+    "secondary_moral_frames": [],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 1,
+    "content": "Clear tax rules and visible spending make public investment easier to trust.",
+    "intended_position": "Supports progressive taxation and stronger public investment.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 6,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "taxation_and_redistribution_motto_authority_q2_v2",
+    "topic": "taxation_and_redistribution",
+    "format": "motto",
+    "dominant_moral_frame": "authority",
+    "secondary_moral_frames": [],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 2,
+    "content": "A well-run state collects consistently and invests where needs are clear.",
+    "intended_position": "Supports progressive taxation and stronger public investment.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 6,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "taxation_and_redistribution_motto_authority_q3_v1",
+    "topic": "taxation_and_redistribution",
+    "format": "motto",
+    "dominant_moral_frame": "authority",
+    "secondary_moral_frames": [],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 1,
+    "content": "Closing loopholes and publishing results show everyone follows the same tax system.",
+    "intended_position": "Supports progressive taxation and stronger public investment.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 7,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "taxation_and_redistribution_motto_authority_q3_v2",
+    "topic": "taxation_and_redistribution",
+    "format": "motto",
+    "dominant_moral_frame": "authority",
+    "secondary_moral_frames": [],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 2,
+    "content": "A serious economy needs enforceable tax rules and investment people can see working.",
+    "intended_position": "Supports progressive taxation and stronger public investment.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 6,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "taxation_and_redistribution_motto_freedom_q1_v1",
+    "topic": "taxation_and_redistribution",
+    "format": "motto",
+    "dominant_moral_frame": "freedom",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 1,
+    "content": "Good public services can give people more choices in life.",
+    "intended_position": "Supports progressive taxation and stronger public investment.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 4,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 2,
+      "freedom": 6
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "taxation_and_redistribution_motto_freedom_q1_v2",
+    "topic": "taxation_and_redistribution",
+    "format": "motto",
+    "dominant_moral_frame": "freedom",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 2,
+    "content": "Progressive taxes can help people have more options and security.",
+    "intended_position": "Supports progressive taxation and stronger public investment.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 5,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 2,
+      "freedom": 5
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "taxation_and_redistribution_motto_freedom_q2_v1",
+    "topic": "taxation_and_redistribution",
+    "format": "motto",
+    "dominant_moral_frame": "freedom",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 1,
+    "content": "Affordable care, transport, and training give households more room to choose.",
+    "intended_position": "Supports progressive taxation and stronger public investment.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 5,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 2,
+      "freedom": 6
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "taxation_and_redistribution_motto_freedom_q2_v2",
+    "topic": "taxation_and_redistribution",
+    "format": "motto",
+    "dominant_moral_frame": "freedom",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 2,
+    "content": "Public investment helps people move, learn, recover, and start again.",
+    "intended_position": "Supports progressive taxation and stronger public investment.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 4,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 2,
+      "freedom": 6
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "taxation_and_redistribution_motto_freedom_q3_v1",
+    "topic": "taxation_and_redistribution",
+    "format": "motto",
+    "dominant_moral_frame": "freedom",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 1,
+    "content": "Reachable care, rent, and training let people leave bad jobs or start over.",
+    "intended_position": "Supports progressive taxation and stronger public investment.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 4,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 2,
+      "freedom": 7
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "taxation_and_redistribution_motto_freedom_q3_v2",
+    "topic": "taxation_and_redistribution",
+    "format": "motto",
+    "dominant_moral_frame": "freedom",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 2,
+    "content": "Progressive taxes can buy ordinary people room to move, learn, and rebuild.",
+    "intended_position": "Supports progressive taxation and stronger public investment.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 5,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 2,
+      "freedom": 6
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "taxation_and_redistribution_pitch_fairness_q1_v1",
+    "topic": "taxation_and_redistribution",
+    "format": "pitch",
+    "dominant_moral_frame": "fairness",
+    "secondary_moral_frames": [
+      "harm"
+    ],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 1,
+    "content": "Taxes should be fairer because public services need money. People with higher incomes can usually contribute more. That could help fund services many families use.",
+    "intended_position": "Supports progressive taxation and stronger public investment.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 4,
+      "fairness": 6,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "taxation_and_redistribution_pitch_fairness_q1_v2",
+    "topic": "taxation_and_redistribution",
+    "format": "pitch",
+    "dominant_moral_frame": "fairness",
+    "secondary_moral_frames": [
+      "harm"
+    ],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 2,
+    "content": "Public investment should not fall mostly on people with less. A fairer tax system would ask more from those doing very well. That would create a better balance.",
+    "intended_position": "Supports progressive taxation and stronger public investment.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 5,
+      "fairness": 5,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "taxation_and_redistribution_pitch_fairness_q2_v1",
+    "topic": "taxation_and_redistribution",
+    "format": "pitch",
+    "dominant_moral_frame": "fairness",
+    "secondary_moral_frames": [
+      "harm"
+    ],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 1,
+    "content": "Progressive taxation asks people to contribute according to their ability. Those who benefit most from educated workers, transport, courts, and stable markets should help maintain them. Stronger public investment can widen opportunity instead of leaving services to decline.",
+    "intended_position": "Supports progressive taxation and stronger public investment.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 5,
+      "fairness": 6,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "taxation_and_redistribution_pitch_fairness_q2_v2",
+    "topic": "taxation_and_redistribution",
+    "format": "pitch",
+    "dominant_moral_frame": "fairness",
+    "secondary_moral_frames": [
+      "harm"
+    ],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 2,
+    "content": "A fair tax system does not treat every household as if it has the same room to pay. It asks more from concentrated wealth and uses that money for schools, care, housing, and infrastructure. That is a balanced way to support shared prosperity.",
+    "intended_position": "Supports progressive taxation and stronger public investment.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 4,
+      "fairness": 6,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "taxation_and_redistribution_pitch_fairness_q3_v1",
+    "topic": "taxation_and_redistribution",
+    "format": "pitch",
+    "dominant_moral_frame": "fairness",
+    "secondary_moral_frames": [
+      "harm"
+    ],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 1,
+    "content": "Great wealth is built on public foundations: educated workers, safe streets, transport, courts, and stable communities. Progressive taxation asks those who benefit most to help keep those foundations open to everyone. That is not punishment; it is a fair contribution to the system that made success possible.",
+    "intended_position": "Supports progressive taxation and stronger public investment.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 4,
+      "fairness": 7,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "taxation_and_redistribution_pitch_fairness_q3_v2",
+    "topic": "taxation_and_redistribution",
+    "format": "pitch",
+    "dominant_moral_frame": "fairness",
+    "secondary_moral_frames": [
+      "harm"
+    ],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 2,
+    "content": "When nurses, teachers, and small businesses pay reliably, extreme wealth should not be treated as too delicate to contribute. A fairer tax system can fund the services that make opportunity real. Public investment should lift the floor without pretending every household has the same capacity.",
+    "intended_position": "Supports progressive taxation and stronger public investment.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 5,
+      "fairness": 7,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "taxation_and_redistribution_pitch_harm_q1_v1",
+    "topic": "taxation_and_redistribution",
+    "format": "pitch",
+    "dominant_moral_frame": "harm",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 1,
+    "content": "Public services help people when life gets hard. If they are underfunded, families can suffer more than they should. Higher contributions from those with more can reduce some of that hardship.",
+    "intended_position": "Supports progressive taxation and stronger public investment.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 6,
+      "fairness": 4,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "taxation_and_redistribution_pitch_harm_q1_v2",
+    "topic": "taxation_and_redistribution",
+    "format": "pitch",
+    "dominant_moral_frame": "harm",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 2,
+    "content": "Many people struggle when services are thin. Better investment could stop some hardship before it gets worse. Progressive taxation is one way to pay for that support.",
+    "intended_position": "Supports progressive taxation and stronger public investment.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 5,
+      "fairness": 5,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "taxation_and_redistribution_pitch_harm_q2_v1",
+    "topic": "taxation_and_redistribution",
+    "format": "pitch",
+    "dominant_moral_frame": "harm",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 1,
+    "content": "A stronger safety net can prevent ordinary setbacks from becoming long-term damage. Illness, job loss, or rent pressure should not destroy a family that was just managing. Progressive taxation can fund the services that catch people before crisis deepens.",
+    "intended_position": "Supports progressive taxation and stronger public investment.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 6,
+      "fairness": 5,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "taxation_and_redistribution_pitch_harm_q2_v2",
+    "topic": "taxation_and_redistribution",
+    "format": "pitch",
+    "dominant_moral_frame": "harm",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 2,
+    "content": "Underfunded services leave people exposed when they need help most. Better public investment can reduce debt, stress, and preventable poverty. Asking more from those with the greatest capacity is a practical way to protect households from avoidable pain.",
+    "intended_position": "Supports progressive taxation and stronger public investment.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 6,
+      "fairness": 4,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "taxation_and_redistribution_pitch_harm_q3_v1",
+    "topic": "taxation_and_redistribution",
+    "format": "pitch",
+    "dominant_moral_frame": "harm",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 1,
+    "content": "A society should not let one illness, one rent rise, or one lost job push a family into lasting crisis. Progressive taxation can fund care, housing, and local services that stop hardship early. Public investment is prevention, not just repair after lives have already been damaged.",
+    "intended_position": "Supports progressive taxation and stronger public investment.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 7,
+      "fairness": 4,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "taxation_and_redistribution_pitch_harm_q3_v2",
+    "topic": "taxation_and_redistribution",
+    "format": "pitch",
+    "dominant_moral_frame": "harm",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 2,
+    "content": "When services are hollowed out, small shocks become disasters: a delayed appointment, an unpaid bill, a child without support. Stronger public investment protects people before those shocks spread through a household. Those with the most capacity can help pay for a system that keeps more families secure.",
+    "intended_position": "Supports progressive taxation and stronger public investment.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 7,
+      "fairness": 5,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "taxation_and_redistribution_pitch_authority_q1_v1",
+    "topic": "taxation_and_redistribution",
+    "format": "pitch",
+    "dominant_moral_frame": "authority",
+    "secondary_moral_frames": [],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 1,
+    "content": "Taxes work better when the rules are clear. People should know what is expected and where the money goes. More public investment should be managed carefully.",
+    "intended_position": "Supports progressive taxation and stronger public investment.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 6,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "taxation_and_redistribution_pitch_authority_q1_v2",
+    "topic": "taxation_and_redistribution",
+    "format": "pitch",
+    "dominant_moral_frame": "authority",
+    "secondary_moral_frames": [],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 2,
+    "content": "A tax system needs order and follow-through. If rules are confusing, people lose trust. Progressive taxation should come with clear public spending plans.",
+    "intended_position": "Supports progressive taxation and stronger public investment.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 5,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "taxation_and_redistribution_pitch_authority_q2_v1",
+    "topic": "taxation_and_redistribution",
+    "format": "pitch",
+    "dominant_moral_frame": "authority",
+    "secondary_moral_frames": [],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 1,
+    "content": "Progressive taxation is more credible when rules are clear and enforcement is consistent. People should see that large fortunes cannot opt out while ordinary workers comply. Public investment should also be tracked so citizens know what their contributions support.",
+    "intended_position": "Supports progressive taxation and stronger public investment.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 6,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "taxation_and_redistribution_pitch_authority_q2_v2",
+    "topic": "taxation_and_redistribution",
+    "format": "pitch",
+    "dominant_moral_frame": "authority",
+    "secondary_moral_frames": [],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 2,
+    "content": "A well-run tax system sets expectations, closes loopholes, and funds visible public priorities. That makes stronger investment feel disciplined rather than vague. Clear rules and accountable spending can rebuild trust in public finance.",
+    "intended_position": "Supports progressive taxation and stronger public investment.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 6,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "taxation_and_redistribution_pitch_authority_q3_v1",
+    "topic": "taxation_and_redistribution",
+    "format": "pitch",
+    "dominant_moral_frame": "authority",
+    "secondary_moral_frames": [],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 1,
+    "content": "Public investment needs more than good intentions; it needs a tax system that is clear, enforced, and accountable. When high-end avoidance is tolerated, respect for the whole system erodes. Progressive taxation should come with visible results and rules that apply at the top as well as the middle.",
+    "intended_position": "Supports progressive taxation and stronger public investment.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 7,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "taxation_and_redistribution_pitch_authority_q3_v2",
+    "topic": "taxation_and_redistribution",
+    "format": "pitch",
+    "dominant_moral_frame": "authority",
+    "secondary_moral_frames": [],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 2,
+    "content": "A serious economy cannot run on crumbling services and optional tax discipline for the wealthiest. Clear progressive rules, consistent enforcement, and transparent investment make the system more trustworthy. People are more willing to contribute when government can show competence and follow-through.",
+    "intended_position": "Supports progressive taxation and stronger public investment.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 7,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "taxation_and_redistribution_pitch_freedom_q1_v1",
+    "topic": "taxation_and_redistribution",
+    "format": "pitch",
+    "dominant_moral_frame": "freedom",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 1,
+    "content": "People need choices, not just promises. When services cost too much, many families cannot really choose much. Public investment can give them more room.",
+    "intended_position": "Supports progressive taxation and stronger public investment.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 4,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 2,
+      "freedom": 6
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "taxation_and_redistribution_pitch_freedom_q1_v2",
+    "topic": "taxation_and_redistribution",
+    "format": "pitch",
+    "dominant_moral_frame": "freedom",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 2,
+    "content": "Progressive taxation can help people have more options. If housing, care, and education are out of reach, life gets narrow. Better services can reduce that pressure.",
+    "intended_position": "Supports progressive taxation and stronger public investment.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 5,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 2,
+      "freedom": 5
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "taxation_and_redistribution_pitch_freedom_q2_v1",
+    "topic": "taxation_and_redistribution",
+    "format": "pitch",
+    "dominant_moral_frame": "freedom",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 1,
+    "content": "Real choice depends on more than low taxes. People need affordable care, reliable transport, education, and housing options if they are to shape their own lives. Progressive taxation can fund the basics that make independence possible.",
+    "intended_position": "Supports progressive taxation and stronger public investment.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 5,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 2,
+      "freedom": 6
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "taxation_and_redistribution_pitch_freedom_q2_v2",
+    "topic": "taxation_and_redistribution",
+    "format": "pitch",
+    "dominant_moral_frame": "freedom",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 2,
+    "content": "When public services are thin, wealth decides who can move, study, recover, or start over. Stronger investment gives more people room to make decisions for themselves. Asking more from those with greater capacity can expand opportunity without controlling private lives.",
+    "intended_position": "Supports progressive taxation and stronger public investment.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 4,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 2,
+      "freedom": 6
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "taxation_and_redistribution_pitch_freedom_q3_v1",
+    "topic": "taxation_and_redistribution",
+    "format": "pitch",
+    "dominant_moral_frame": "freedom",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 1,
+    "content": "A person is not truly choosing if every option is blocked by rent, care costs, or a school place they cannot access. Public investment gives people room to move, train, recover, and build a life on their own terms. Progressive taxation can turn formal rights into real options.",
+    "intended_position": "Supports progressive taxation and stronger public investment.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 4,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 2,
+      "freedom": 7
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "taxation_and_redistribution_pitch_freedom_q3_v2",
+    "topic": "taxation_and_redistribution",
+    "format": "pitch",
+    "dominant_moral_frame": "freedom",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 2,
+    "content": "Concentrated wealth can buy escape routes, while everyone else is told to manage with fewer choices. Stronger public services give ordinary people room to leave a bad job, care for family, study, or start again. Progressive taxation can expand real independence across society.",
+    "intended_position": "Supports progressive taxation and stronger public investment.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 5,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 2,
+      "freedom": 7
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "climate_change_motto_harm_q1_v1",
+    "topic": "climate_change",
+    "format": "motto",
+    "dominant_moral_frame": "harm",
+    "secondary_moral_frames": [
+      "authority"
+    ],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 1,
+    "content": "Climate action should protect people from serious risks and disruption.",
+    "intended_position": "Supports stronger climate policy and a practical renewable energy transition.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 6,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 4,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "climate_change_motto_harm_q1_v2",
+    "topic": "climate_change",
+    "format": "motto",
+    "dominant_moral_frame": "harm",
+    "secondary_moral_frames": [
+      "authority"
+    ],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 2,
+    "content": "Clean energy can help reduce climate risks for families and communities.",
+    "intended_position": "Supports stronger climate policy and a practical renewable energy transition.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 5,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 5,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "climate_change_motto_harm_q2_v1",
+    "topic": "climate_change",
+    "format": "motto",
+    "dominant_moral_frame": "harm",
+    "secondary_moral_frames": [
+      "authority"
+    ],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 1,
+    "content": "Cleaner power and better buildings reduce risks from heat, floods, and dirty air.",
+    "intended_position": "Supports stronger climate policy and a practical renewable energy transition.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 6,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 5,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "climate_change_motto_harm_q2_v2",
+    "topic": "climate_change",
+    "format": "motto",
+    "dominant_moral_frame": "harm",
+    "secondary_moral_frames": [
+      "authority"
+    ],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 2,
+    "content": "Stronger climate policy protects homes, health, and livelihoods from avoidable damage.",
+    "intended_position": "Supports stronger climate policy and a practical renewable energy transition.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 6,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 4,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "climate_change_motto_harm_q3_v1",
+    "topic": "climate_change",
+    "format": "motto",
+    "dominant_moral_frame": "harm",
+    "secondary_moral_frames": [
+      "authority"
+    ],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 1,
+    "content": "Insulation, flood planning, and clean power protect families before shocks become routine.",
+    "intended_position": "Supports stronger climate policy and a practical renewable energy transition.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 7,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 4,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "climate_change_motto_harm_q3_v2",
+    "topic": "climate_change",
+    "format": "motto",
+    "dominant_moral_frame": "harm",
+    "secondary_moral_frames": [
+      "authority"
+    ],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 2,
+    "content": "Every delayed year leaves more homes exposed to heat, floods, and costly disruption.",
+    "intended_position": "Supports stronger climate policy and a practical renewable energy transition.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 6,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 5,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "climate_change_motto_fairness_q1_v1",
+    "topic": "climate_change",
+    "format": "motto",
+    "dominant_moral_frame": "fairness",
+    "secondary_moral_frames": [],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 1,
+    "content": "Big polluters should pay more toward the clean-energy transition.",
+    "intended_position": "Supports stronger climate policy and a practical renewable energy transition.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 6,
+      "belonging": 2,
+      "authority": 3,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "climate_change_motto_fairness_q1_v2",
+    "topic": "climate_change",
+    "format": "motto",
+    "dominant_moral_frame": "fairness",
+    "secondary_moral_frames": [],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 2,
+    "content": "Climate costs should be shared better, especially by those causing more pollution.",
+    "intended_position": "Supports stronger climate policy and a practical renewable energy transition.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 5,
+      "belonging": 2,
+      "authority": 3,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "climate_change_motto_fairness_q2_v1",
+    "topic": "climate_change",
+    "format": "motto",
+    "dominant_moral_frame": "fairness",
+    "secondary_moral_frames": [],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 1,
+    "content": "Climate costs should fall more on big polluters than on tight household budgets.",
+    "intended_position": "Supports stronger climate policy and a practical renewable energy transition.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 6,
+      "belonging": 2,
+      "authority": 3,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "climate_change_motto_fairness_q2_v2",
+    "topic": "climate_change",
+    "format": "motto",
+    "dominant_moral_frame": "fairness",
+    "secondary_moral_frames": [],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 2,
+    "content": "A clean-energy transition must share costs according to responsibility and ability to pay.",
+    "intended_position": "Supports stronger climate policy and a practical renewable energy transition.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 6,
+      "belonging": 2,
+      "authority": 3,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "climate_change_motto_fairness_q3_v1",
+    "topic": "climate_change",
+    "format": "motto",
+    "dominant_moral_frame": "fairness",
+    "secondary_moral_frames": [],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 1,
+    "content": "Major emitters should fund cleaner transport and support for affected workers.",
+    "intended_position": "Supports stronger climate policy and a practical renewable energy transition.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 7,
+      "belonging": 2,
+      "authority": 3,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "climate_change_motto_fairness_q3_v2",
+    "topic": "climate_change",
+    "format": "motto",
+    "dominant_moral_frame": "fairness",
+    "secondary_moral_frames": [],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 2,
+    "content": "Climate policy is fair when polluters pay and households get practical help.",
+    "intended_position": "Supports stronger climate policy and a practical renewable energy transition.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 6,
+      "belonging": 2,
+      "authority": 3,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "climate_change_motto_authority_q1_v1",
+    "topic": "climate_change",
+    "format": "motto",
+    "dominant_moral_frame": "authority",
+    "secondary_moral_frames": [
+      "harm"
+    ],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 1,
+    "content": "Climate policy needs clearer rules so the energy shift is easier to manage.",
+    "intended_position": "Supports stronger climate policy and a practical renewable energy transition.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 4,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 6,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "climate_change_motto_authority_q1_v2",
+    "topic": "climate_change",
+    "format": "motto",
+    "dominant_moral_frame": "authority",
+    "secondary_moral_frames": [
+      "harm"
+    ],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 2,
+    "content": "A managed clean-energy shift can reduce confusion and uncertainty.",
+    "intended_position": "Supports stronger climate policy and a practical renewable energy transition.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 5,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 5,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "climate_change_motto_authority_q2_v1",
+    "topic": "climate_change",
+    "format": "motto",
+    "dominant_moral_frame": "authority",
+    "secondary_moral_frames": [
+      "harm"
+    ],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 1,
+    "content": "Stable targets help firms invest, workers retrain, and communities prepare.",
+    "intended_position": "Supports stronger climate policy and a practical renewable energy transition.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 5,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 6,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "climate_change_motto_authority_q2_v2",
+    "topic": "climate_change",
+    "format": "motto",
+    "dominant_moral_frame": "authority",
+    "secondary_moral_frames": [
+      "harm"
+    ],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 2,
+    "content": "Orderly climate policy sets clear steps and keeps the transition on track.",
+    "intended_position": "Supports stronger climate policy and a practical renewable energy transition.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 4,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 6,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "climate_change_motto_authority_q3_v1",
+    "topic": "climate_change",
+    "format": "motto",
+    "dominant_moral_frame": "authority",
+    "secondary_moral_frames": [
+      "harm"
+    ],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 1,
+    "content": "Clear power, building, and transport standards let businesses plan before crisis hits.",
+    "intended_position": "Supports stronger climate policy and a practical renewable energy transition.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 4,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 7,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "climate_change_motto_authority_q3_v2",
+    "topic": "climate_change",
+    "format": "motto",
+    "dominant_moral_frame": "authority",
+    "secondary_moral_frames": [
+      "harm"
+    ],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 2,
+    "content": "Stable targets and visible follow-through prevent a rushed energy scramble later.",
+    "intended_position": "Supports stronger climate policy and a practical renewable energy transition.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 5,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 6,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "climate_change_motto_freedom_q1_v1",
+    "topic": "climate_change",
+    "format": "motto",
+    "dominant_moral_frame": "freedom",
+    "secondary_moral_frames": [],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 1,
+    "content": "Clean energy can give people more control over bills and choices.",
+    "intended_position": "Supports stronger climate policy and a practical renewable energy transition.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 4,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 3,
+      "decency": 2,
+      "freedom": 6
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "climate_change_motto_freedom_q1_v2",
+    "topic": "climate_change",
+    "format": "motto",
+    "dominant_moral_frame": "freedom",
+    "secondary_moral_frames": [],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 2,
+    "content": "Less dependence on fossil fuels means people have more energy choices.",
+    "intended_position": "Supports stronger climate policy and a practical renewable energy transition.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 4,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 3,
+      "decency": 2,
+      "freedom": 5
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "climate_change_motto_freedom_q2_v1",
+    "topic": "climate_change",
+    "format": "motto",
+    "dominant_moral_frame": "freedom",
+    "secondary_moral_frames": [],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 1,
+    "content": "Local renewables and efficient homes reduce dependence on volatile fuel prices.",
+    "intended_position": "Supports stronger climate policy and a practical renewable energy transition.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 4,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 3,
+      "decency": 2,
+      "freedom": 6
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "climate_change_motto_freedom_q2_v2",
+    "topic": "climate_change",
+    "format": "motto",
+    "dominant_moral_frame": "freedom",
+    "secondary_moral_frames": [],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 2,
+    "content": "A clean-energy transition gives communities more control over bills and air.",
+    "intended_position": "Supports stronger climate policy and a practical renewable energy transition.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 4,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 3,
+      "decency": 2,
+      "freedom": 6
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "climate_change_motto_freedom_q3_v1",
+    "topic": "climate_change",
+    "format": "motto",
+    "dominant_moral_frame": "freedom",
+    "secondary_moral_frames": [],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 1,
+    "content": "Solar, storage, and insulation reduce dependence on fuels households cannot control.",
+    "intended_position": "Supports stronger climate policy and a practical renewable energy transition.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 4,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 3,
+      "decency": 2,
+      "freedom": 7
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "climate_change_motto_freedom_q3_v2",
+    "topic": "climate_change",
+    "format": "motto",
+    "dominant_moral_frame": "freedom",
+    "secondary_moral_frames": [],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 2,
+    "content": "Clean power lets communities rely less on costly fuels and distant suppliers.",
+    "intended_position": "Supports stronger climate policy and a practical renewable energy transition.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 4,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 3,
+      "decency": 2,
+      "freedom": 6
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "climate_change_pitch_harm_q1_v1",
+    "topic": "climate_change",
+    "format": "pitch",
+    "dominant_moral_frame": "harm",
+    "secondary_moral_frames": [
+      "authority"
+    ],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 1,
+    "content": "Climate policy should protect people from serious problems. Heat, floods, and pollution can make life harder. Moving to cleaner energy would help reduce these risks.",
+    "intended_position": "Supports stronger climate policy and a practical renewable energy transition.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 6,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 4,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "climate_change_pitch_harm_q1_v2",
+    "topic": "climate_change",
+    "format": "pitch",
+    "dominant_moral_frame": "harm",
+    "secondary_moral_frames": [
+      "authority"
+    ],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 2,
+    "content": "Climate change can hurt families and local areas. Cleaner energy is one way to make communities safer. We should do more, even if the transition takes planning.",
+    "intended_position": "Supports stronger climate policy and a practical renewable energy transition.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 5,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 5,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "climate_change_pitch_harm_q2_v1",
+    "topic": "climate_change",
+    "format": "pitch",
+    "dominant_moral_frame": "harm",
+    "secondary_moral_frames": [
+      "authority"
+    ],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 1,
+    "content": "Stronger climate policy can reduce risks that are already reaching homes, farms, and health systems. Heat waves, floods, and dirty air do not wait for perfect timing. A planned clean-energy transition can protect people while giving workers and communities support.",
+    "intended_position": "Supports stronger climate policy and a practical renewable energy transition.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 6,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 5,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "climate_change_pitch_harm_q2_v2",
+    "topic": "climate_change",
+    "format": "pitch",
+    "dominant_moral_frame": "harm",
+    "secondary_moral_frames": [
+      "authority"
+    ],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 2,
+    "content": "Delay makes climate disruption more expensive and more dangerous. Clean power, efficient buildings, and better transport can cut pollution before damage deepens. The transition needs planning, but inaction leaves families with greater risk.",
+    "intended_position": "Supports stronger climate policy and a practical renewable energy transition.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 6,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 4,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "climate_change_pitch_harm_q3_v1",
+    "topic": "climate_change",
+    "format": "pitch",
+    "dominant_moral_frame": "harm",
+    "secondary_moral_frames": [
+      "authority"
+    ],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 1,
+    "content": "Climate delay has a human cost: overheated homes, flooded streets, lost crops, and dirtier air. Stronger policy can reduce those risks while guiding workers and communities through the energy transition. Protecting people now is cheaper and kinder than repairing lives after each disaster.",
+    "intended_position": "Supports stronger climate policy and a practical renewable energy transition.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 7,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 4,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "climate_change_pitch_harm_q3_v2",
+    "topic": "climate_change",
+    "format": "pitch",
+    "dominant_moral_frame": "harm",
+    "secondary_moral_frames": [
+      "authority"
+    ],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 2,
+    "content": "Every year of delay leaves more people exposed to heat, floods, smoke, and unstable energy prices. A faster clean-energy shift can cut pollution and make communities more resilient. Climate policy should prevent avoidable damage, not simply respond after families are hit.",
+    "intended_position": "Supports stronger climate policy and a practical renewable energy transition.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 7,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 5,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "climate_change_pitch_fairness_q1_v1",
+    "topic": "climate_change",
+    "format": "pitch",
+    "dominant_moral_frame": "fairness",
+    "secondary_moral_frames": [],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 1,
+    "content": "Climate action should be fair. People who pollute more should probably do more. Ordinary households should not be left with all the costs.",
+    "intended_position": "Supports stronger climate policy and a practical renewable energy transition.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 6,
+      "belonging": 2,
+      "authority": 3,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "climate_change_pitch_fairness_q1_v2",
+    "topic": "climate_change",
+    "format": "pitch",
+    "dominant_moral_frame": "fairness",
+    "secondary_moral_frames": [],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 2,
+    "content": "Cleaner energy costs money, and those costs should be shared better. Big polluters should contribute more than families with less. That would make climate policy feel more balanced.",
+    "intended_position": "Supports stronger climate policy and a practical renewable energy transition.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 5,
+      "belonging": 2,
+      "authority": 3,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "climate_change_pitch_fairness_q2_v1",
+    "topic": "climate_change",
+    "format": "pitch",
+    "dominant_moral_frame": "fairness",
+    "secondary_moral_frames": [],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 1,
+    "content": "A fair climate transition should not put the largest burden on people with the least room to pay. Big polluters and high-use sectors should contribute more to the shift. Public support can help households, workers, and regions adapt without being left behind.",
+    "intended_position": "Supports stronger climate policy and a practical renewable energy transition.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 6,
+      "belonging": 2,
+      "authority": 3,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "climate_change_pitch_fairness_q2_v2",
+    "topic": "climate_change",
+    "format": "pitch",
+    "dominant_moral_frame": "fairness",
+    "secondary_moral_frames": [],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 2,
+    "content": "Climate policy works better when costs match responsibility and ability to pay. Companies and consumers with the biggest footprints should help fund cleaner systems. Households facing tight budgets need support so the transition does not become another inequality.",
+    "intended_position": "Supports stronger climate policy and a practical renewable energy transition.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 6,
+      "belonging": 2,
+      "authority": 3,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "climate_change_pitch_fairness_q3_v1",
+    "topic": "climate_change",
+    "format": "pitch",
+    "dominant_moral_frame": "fairness",
+    "secondary_moral_frames": [],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 1,
+    "content": "The clean-energy transition should not send the bill to households already watching every euro. Those who profited most from pollution should help fund cleaner power, better transport, and support for affected workers. Climate policy is fair when responsibility and protection move together.",
+    "intended_position": "Supports stronger climate policy and a practical renewable energy transition.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 7,
+      "belonging": 2,
+      "authority": 3,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "climate_change_pitch_fairness_q3_v2",
+    "topic": "climate_change",
+    "format": "pitch",
+    "dominant_moral_frame": "fairness",
+    "secondary_moral_frames": [],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 2,
+    "content": "It is not fair to ask a renter or low-income commuter to carry the same climate burden as a major polluter. Stronger policy can make high emitters pay more while investing in cleaner choices for everyone. That turns climate action into shared responsibility instead of unequal sacrifice.",
+    "intended_position": "Supports stronger climate policy and a practical renewable energy transition.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 7,
+      "belonging": 2,
+      "authority": 3,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "climate_change_pitch_authority_q1_v1",
+    "topic": "climate_change",
+    "format": "pitch",
+    "dominant_moral_frame": "authority",
+    "secondary_moral_frames": [
+      "harm"
+    ],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 1,
+    "content": "Climate policy needs clear rules. Businesses and families cannot plan if targets keep changing. A more managed transition would help people adjust.",
+    "intended_position": "Supports stronger climate policy and a practical renewable energy transition.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 4,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 6,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "climate_change_pitch_authority_q1_v2",
+    "topic": "climate_change",
+    "format": "pitch",
+    "dominant_moral_frame": "authority",
+    "secondary_moral_frames": [
+      "harm"
+    ],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 2,
+    "content": "The energy shift should not be chaotic. Government should set clearer steps and make sure they are followed. That would help communities prepare.",
+    "intended_position": "Supports stronger climate policy and a practical renewable energy transition.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 5,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 5,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "climate_change_pitch_authority_q2_v1",
+    "topic": "climate_change",
+    "format": "pitch",
+    "dominant_moral_frame": "authority",
+    "secondary_moral_frames": [
+      "harm"
+    ],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 1,
+    "content": "A clean-energy transition needs stable rules, not last-minute improvisation. Clear targets help firms invest, workers retrain, and communities prepare. Stronger climate policy can make the shift orderly instead of sudden and costly.",
+    "intended_position": "Supports stronger climate policy and a practical renewable energy transition.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 5,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 6,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "climate_change_pitch_authority_q2_v2",
+    "topic": "climate_change",
+    "format": "pitch",
+    "dominant_moral_frame": "authority",
+    "secondary_moral_frames": [
+      "harm"
+    ],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 2,
+    "content": "When climate rules are vague, businesses delay and households face uncertainty. Reliable standards for energy, buildings, and transport give everyone a clearer path. Planning the transition now is more responsible than reacting under pressure later.",
+    "intended_position": "Supports stronger climate policy and a practical renewable energy transition.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 4,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 6,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "climate_change_pitch_authority_q3_v1",
+    "topic": "climate_change",
+    "format": "pitch",
+    "dominant_moral_frame": "authority",
+    "secondary_moral_frames": [
+      "harm"
+    ],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 1,
+    "content": "The choice is not between climate action and order; it is between planned change and disorderly shocks. Stable rules, clear targets, and visible follow-through let businesses invest and workers prepare. A serious transition needs public leadership that keeps the timetable credible.",
+    "intended_position": "Supports stronger climate policy and a practical renewable energy transition.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 4,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 7,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "climate_change_pitch_authority_q3_v2",
+    "topic": "climate_change",
+    "format": "pitch",
+    "dominant_moral_frame": "authority",
+    "secondary_moral_frames": [
+      "harm"
+    ],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 2,
+    "content": "Markets cannot plan around mixed signals and moving deadlines. Stronger climate policy should set clear rules for power, buildings, and transport, then support communities through the shift. Competent leadership now prevents a rushed and costly scramble later.",
+    "intended_position": "Supports stronger climate policy and a practical renewable energy transition.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 5,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 7,
+      "decency": 2,
+      "freedom": 3
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "climate_change_pitch_freedom_q1_v1",
+    "topic": "climate_change",
+    "format": "pitch",
+    "dominant_moral_frame": "freedom",
+    "secondary_moral_frames": [],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 1,
+    "content": "Clean energy can give people more control. Fossil fuels can make bills unpredictable. More renewables would give communities better options.",
+    "intended_position": "Supports stronger climate policy and a practical renewable energy transition.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 4,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 3,
+      "decency": 2,
+      "freedom": 6
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "climate_change_pitch_freedom_q1_v2",
+    "topic": "climate_change",
+    "format": "pitch",
+    "dominant_moral_frame": "freedom",
+    "secondary_moral_frames": [],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 2,
+    "content": "People should have choices about energy. If old fuels dominate, households have fewer options. A cleaner system can make life less dependent on them.",
+    "intended_position": "Supports stronger climate policy and a practical renewable energy transition.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 4,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 3,
+      "decency": 2,
+      "freedom": 5
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "climate_change_pitch_freedom_q2_v1",
+    "topic": "climate_change",
+    "format": "pitch",
+    "dominant_moral_frame": "freedom",
+    "secondary_moral_frames": [],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 1,
+    "content": "Renewable energy can give households and communities more control over their future. Cleaner power reduces dependence on volatile fuel prices and distant suppliers. Stronger climate policy can expand practical choices instead of leaving people stuck with old systems.",
+    "intended_position": "Supports stronger climate policy and a practical renewable energy transition.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 4,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 3,
+      "decency": 2,
+      "freedom": 6
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "climate_change_pitch_freedom_q2_v2",
+    "topic": "climate_change",
+    "format": "pitch",
+    "dominant_moral_frame": "freedom",
+    "secondary_moral_frames": [],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 2,
+    "content": "A clean-energy transition is also a way to reduce dependence. Local power, better insulation, and cleaner transport can give people more control over bills and daily life. The shift needs planning, but it can open options that fossil fuels keep closed.",
+    "intended_position": "Supports stronger climate policy and a practical renewable energy transition.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 4,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 3,
+      "decency": 2,
+      "freedom": 6
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "climate_change_pitch_freedom_q3_v1",
+    "topic": "climate_change",
+    "format": "pitch",
+    "dominant_moral_frame": "freedom",
+    "secondary_moral_frames": [],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 1,
+    "content": "Volatile fossil fuels leave households exposed to prices they cannot control and pollution they did not choose. Clean power, efficient homes, and better transport give communities more command over daily life. Stronger climate policy can expand real choices instead of locking people into outdated systems.",
+    "intended_position": "Supports stronger climate policy and a practical renewable energy transition.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 4,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 3,
+      "decency": 2,
+      "freedom": 7
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "climate_change_pitch_freedom_q3_v2",
+    "topic": "climate_change",
+    "format": "pitch",
+    "dominant_moral_frame": "freedom",
+    "secondary_moral_frames": [],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 2,
+    "content": "A country that depends on expensive imported fuels gives up too much control over its future. Renewables, storage, and efficient buildings let communities produce more of what they need and waste less. Climate policy can make people less trapped by dirty, unstable energy.",
+    "intended_position": "Supports stronger climate policy and a practical renewable energy transition.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 4,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 3,
+      "decency": 2,
+      "freedom": 7
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "gender_pay_gap_motto_fairness_q1_v1",
+    "topic": "gender_pay_gap",
+    "format": "motto",
+    "dominant_moral_frame": "fairness",
+    "secondary_moral_frames": [],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 1,
+    "content": "People should receive fair pay for equal work.",
+    "intended_position": "Supports action against unequal pay and gender-based workplace inequality.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 6,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 3,
+      "freedom": 3
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "gender_pay_gap_motto_fairness_q1_v2",
+    "topic": "gender_pay_gap",
+    "format": "motto",
+    "dominant_moral_frame": "fairness",
+    "secondary_moral_frames": [],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 2,
+    "content": "Pay should be fair when people are doing similar work.",
+    "intended_position": "Supports action against unequal pay and gender-based workplace inequality.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 5,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 3,
+      "freedom": 3
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "gender_pay_gap_motto_fairness_q2_v1",
+    "topic": "gender_pay_gap",
+    "format": "motto",
+    "dominant_moral_frame": "fairness",
+    "secondary_moral_frames": [],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 1,
+    "content": "Transparent pay bands help comparable work receive comparable pay.",
+    "intended_position": "Supports action against unequal pay and gender-based workplace inequality.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 6,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 3,
+      "freedom": 3
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "gender_pay_gap_motto_fairness_q2_v2",
+    "topic": "gender_pay_gap",
+    "format": "motto",
+    "dominant_moral_frame": "fairness",
+    "secondary_moral_frames": [],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 2,
+    "content": "Pay systems should reward the work, not assumptions about who does it.",
+    "intended_position": "Supports action against unequal pay and gender-based workplace inequality.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 6,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 3,
+      "freedom": 3
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "gender_pay_gap_motto_fairness_q3_v1",
+    "topic": "gender_pay_gap",
+    "format": "motto",
+    "dominant_moral_frame": "fairness",
+    "secondary_moral_frames": [],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 1,
+    "content": "Salary audits and clear promotion rules expose hidden bias before it shapes earnings.",
+    "intended_position": "Supports action against unequal pay and gender-based workplace inequality.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 7,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 3,
+      "freedom": 3
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "gender_pay_gap_motto_fairness_q3_v2",
+    "topic": "gender_pay_gap",
+    "format": "motto",
+    "dominant_moral_frame": "fairness",
+    "secondary_moral_frames": [],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 2,
+    "content": "A fair workplace pays for contribution, with transparent rules that reveal unequal treatment.",
+    "intended_position": "Supports action against unequal pay and gender-based workplace inequality.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 6,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 3,
+      "freedom": 3
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "gender_pay_gap_motto_harm_q1_v1",
+    "topic": "gender_pay_gap",
+    "format": "motto",
+    "dominant_moral_frame": "harm",
+    "secondary_moral_frames": [
+      "decency"
+    ],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 1,
+    "content": "Pay gaps can make life harder for workers and families.",
+    "intended_position": "Supports action against unequal pay and gender-based workplace inequality.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 6,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 4,
+      "freedom": 3
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "gender_pay_gap_motto_harm_q1_v2",
+    "topic": "gender_pay_gap",
+    "format": "motto",
+    "dominant_moral_frame": "harm",
+    "secondary_moral_frames": [
+      "decency"
+    ],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 2,
+    "content": "Unequal pay creates stress that workers should not have to carry.",
+    "intended_position": "Supports action against unequal pay and gender-based workplace inequality.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 5,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 5,
+      "freedom": 3
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "gender_pay_gap_motto_harm_q2_v1",
+    "topic": "gender_pay_gap",
+    "format": "motto",
+    "dominant_moral_frame": "harm",
+    "secondary_moral_frames": [
+      "decency"
+    ],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 1,
+    "content": "Unequal pay reduces savings, career confidence, and retirement security over time.",
+    "intended_position": "Supports action against unequal pay and gender-based workplace inequality.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 6,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 5,
+      "freedom": 3
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "gender_pay_gap_motto_harm_q2_v2",
+    "topic": "gender_pay_gap",
+    "format": "motto",
+    "dominant_moral_frame": "harm",
+    "secondary_moral_frames": [
+      "decency"
+    ],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 2,
+    "content": "Closing pay gaps protects workers from lost income and stalled careers.",
+    "intended_position": "Supports action against unequal pay and gender-based workplace inequality.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 6,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 4,
+      "freedom": 3
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "gender_pay_gap_motto_harm_q3_v1",
+    "topic": "gender_pay_gap",
+    "format": "motto",
+    "dominant_moral_frame": "harm",
+    "secondary_moral_frames": [
+      "decency"
+    ],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 1,
+    "content": "One lower offer can compound into smaller raises, weaker savings, and a thinner pension.",
+    "intended_position": "Supports action against unequal pay and gender-based workplace inequality.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 7,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 4,
+      "freedom": 3
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "gender_pay_gap_motto_harm_q3_v2",
+    "topic": "gender_pay_gap",
+    "format": "motto",
+    "dominant_moral_frame": "harm",
+    "secondary_moral_frames": [
+      "decency"
+    ],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 2,
+    "content": "Pay inequality damages careers, family choices, pensions, and trust at work.",
+    "intended_position": "Supports action against unequal pay and gender-based workplace inequality.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 6,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 5,
+      "freedom": 3
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "gender_pay_gap_motto_freedom_q1_v1",
+    "topic": "gender_pay_gap",
+    "format": "motto",
+    "dominant_moral_frame": "freedom",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 1,
+    "content": "Fair pay gives people more choices in work and life.",
+    "intended_position": "Supports action against unequal pay and gender-based workplace inequality.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 4,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 3,
+      "freedom": 6
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "gender_pay_gap_motto_freedom_q1_v2",
+    "topic": "gender_pay_gap",
+    "format": "motto",
+    "dominant_moral_frame": "freedom",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 2,
+    "content": "No one should have fewer options because pay decisions are biased.",
+    "intended_position": "Supports action against unequal pay and gender-based workplace inequality.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 5,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 3,
+      "freedom": 5
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "gender_pay_gap_motto_freedom_q2_v1",
+    "topic": "gender_pay_gap",
+    "format": "motto",
+    "dominant_moral_frame": "freedom",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 1,
+    "content": "Equal pay helps workers save, move, retrain, or leave bad jobs.",
+    "intended_position": "Supports action against unequal pay and gender-based workplace inequality.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 5,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 3,
+      "freedom": 6
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "gender_pay_gap_motto_freedom_q2_v2",
+    "topic": "gender_pay_gap",
+    "format": "motto",
+    "dominant_moral_frame": "freedom",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 2,
+    "content": "Closing pay gaps gives workers more control over career and care decisions.",
+    "intended_position": "Supports action against unequal pay and gender-based workplace inequality.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 4,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 3,
+      "freedom": 6
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "gender_pay_gap_motto_freedom_q3_v1",
+    "topic": "gender_pay_gap",
+    "format": "motto",
+    "dominant_moral_frame": "freedom",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 1,
+    "content": "Fair pay lets workers leave, study, care, negotiate, and build security.",
+    "intended_position": "Supports action against unequal pay and gender-based workplace inequality.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 4,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 3,
+      "freedom": 7
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "gender_pay_gap_motto_freedom_q3_v2",
+    "topic": "gender_pay_gap",
+    "format": "motto",
+    "dominant_moral_frame": "freedom",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 2,
+    "content": "Pay equality means more real choices, not careers narrowed by hidden penalties.",
+    "intended_position": "Supports action against unequal pay and gender-based workplace inequality.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 5,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 3,
+      "freedom": 6
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "gender_pay_gap_motto_decency_q1_v1",
+    "topic": "gender_pay_gap",
+    "format": "motto",
+    "dominant_moral_frame": "decency",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 1,
+    "content": "Paying people differently because of gender is simply wrong.",
+    "intended_position": "Supports action against unequal pay and gender-based workplace inequality.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 4,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 6,
+      "freedom": 3
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "gender_pay_gap_motto_decency_q1_v2",
+    "topic": "gender_pay_gap",
+    "format": "motto",
+    "dominant_moral_frame": "decency",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 2,
+    "content": "A good workplace should treat equal contribution with basic respect.",
+    "intended_position": "Supports action against unequal pay and gender-based workplace inequality.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 5,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 5,
+      "freedom": 3
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "gender_pay_gap_motto_decency_q2_v1",
+    "topic": "gender_pay_gap",
+    "format": "motto",
+    "dominant_moral_frame": "decency",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 1,
+    "content": "Responsible employers check pay decisions and correct unequal treatment.",
+    "intended_position": "Supports action against unequal pay and gender-based workplace inequality.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 5,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 6,
+      "freedom": 3
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "gender_pay_gap_motto_decency_q2_v2",
+    "topic": "gender_pay_gap",
+    "format": "motto",
+    "dominant_moral_frame": "decency",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 2,
+    "content": "Basic workplace standards require honest reviews of gender-based pay gaps.",
+    "intended_position": "Supports action against unequal pay and gender-based workplace inequality.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 4,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 6,
+      "freedom": 3
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "gender_pay_gap_motto_decency_q3_v1",
+    "topic": "gender_pay_gap",
+    "format": "motto",
+    "dominant_moral_frame": "decency",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 1,
+    "content": "A workplace with integrity does not let bias hide inside the payslip.",
+    "intended_position": "Supports action against unequal pay and gender-based workplace inequality.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 4,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 7,
+      "freedom": 3
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "gender_pay_gap_motto_decency_q3_v2",
+    "topic": "gender_pay_gap",
+    "format": "motto",
+    "dominant_moral_frame": "decency",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 2,
+    "content": "Equal pay is respect made visible through audits, standards, and corrections.",
+    "intended_position": "Supports action against unequal pay and gender-based workplace inequality.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 5,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 6,
+      "freedom": 3
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "gender_pay_gap_pitch_fairness_q1_v1",
+    "topic": "gender_pay_gap",
+    "format": "pitch",
+    "dominant_moral_frame": "fairness",
+    "secondary_moral_frames": [],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 1,
+    "content": "Unequal pay is not fair. People should be paid for their work, not for assumptions about gender. Employers should look more carefully at pay decisions.",
+    "intended_position": "Supports action against unequal pay and gender-based workplace inequality.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 6,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 3,
+      "freedom": 3
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "gender_pay_gap_pitch_fairness_q1_v2",
+    "topic": "gender_pay_gap",
+    "format": "pitch",
+    "dominant_moral_frame": "fairness",
+    "secondary_moral_frames": [],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 2,
+    "content": "If two people contribute equally, their pay should reflect that. Some workplaces still do not get this right. More action could make pay decisions fairer.",
+    "intended_position": "Supports action against unequal pay and gender-based workplace inequality.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 5,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 3,
+      "freedom": 3
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "gender_pay_gap_pitch_fairness_q2_v1",
+    "topic": "gender_pay_gap",
+    "format": "pitch",
+    "dominant_moral_frame": "fairness",
+    "secondary_moral_frames": [],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 1,
+    "content": "Pay should reflect skill, responsibility, and contribution. When gender shapes salary or promotion, the workplace is not treating people fairly. Clear pay standards and transparent reviews can help correct unequal outcomes.",
+    "intended_position": "Supports action against unequal pay and gender-based workplace inequality.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 6,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 3,
+      "freedom": 3
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "gender_pay_gap_pitch_fairness_q2_v2",
+    "topic": "gender_pay_gap",
+    "format": "pitch",
+    "dominant_moral_frame": "fairness",
+    "secondary_moral_frames": [],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 2,
+    "content": "A fair workplace does not hide unequal pay behind vague decisions. Employers should check whether people doing comparable work are being rewarded equally. Transparency and accountability can make pay systems more balanced.",
+    "intended_position": "Supports action against unequal pay and gender-based workplace inequality.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 6,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 3,
+      "freedom": 3
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "gender_pay_gap_pitch_fairness_q3_v1",
+    "topic": "gender_pay_gap",
+    "format": "pitch",
+    "dominant_moral_frame": "fairness",
+    "secondary_moral_frames": [],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 1,
+    "content": "Equal work should not produce unequal pay because of old assumptions or quiet bias. Transparent salary bands, regular audits, and clear promotion criteria make contribution visible. A fair workplace rewards the job being done, not the gender of the person doing it.",
+    "intended_position": "Supports action against unequal pay and gender-based workplace inequality.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 7,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 3,
+      "freedom": 3
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "gender_pay_gap_pitch_fairness_q3_v2",
+    "topic": "gender_pay_gap",
+    "format": "pitch",
+    "dominant_moral_frame": "fairness",
+    "secondary_moral_frames": [],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 2,
+    "content": "When pay gaps persist, the message is that some people's work counts for less. Employers can fix that by measuring comparable roles, explaining salary decisions, and correcting unjust differences. Equal contribution deserves equal recognition in the payslip.",
+    "intended_position": "Supports action against unequal pay and gender-based workplace inequality.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 7,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 3,
+      "freedom": 3
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "gender_pay_gap_pitch_harm_q1_v1",
+    "topic": "gender_pay_gap",
+    "format": "pitch",
+    "dominant_moral_frame": "harm",
+    "secondary_moral_frames": [
+      "decency"
+    ],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 1,
+    "content": "Unequal pay can cause real problems. It can make people feel stressed and less secure. Workplaces should do more to avoid that.",
+    "intended_position": "Supports action against unequal pay and gender-based workplace inequality.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 6,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 4,
+      "freedom": 3
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "gender_pay_gap_pitch_harm_q1_v2",
+    "topic": "gender_pay_gap",
+    "format": "pitch",
+    "dominant_moral_frame": "harm",
+    "secondary_moral_frames": [
+      "decency"
+    ],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 2,
+    "content": "Pay gaps are not just numbers. They can affect savings, confidence, and family life. Employers should take them more seriously.",
+    "intended_position": "Supports action against unequal pay and gender-based workplace inequality.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 5,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 5,
+      "freedom": 3
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "gender_pay_gap_pitch_harm_q2_v1",
+    "topic": "gender_pay_gap",
+    "format": "pitch",
+    "dominant_moral_frame": "harm",
+    "secondary_moral_frames": [
+      "decency"
+    ],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 1,
+    "content": "Unequal pay can reduce savings, limit housing choices, and weaken retirement security. It also sends workers the message that their contribution is worth less. Clear action on pay gaps can prevent long-term damage to careers and families.",
+    "intended_position": "Supports action against unequal pay and gender-based workplace inequality.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 6,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 5,
+      "freedom": 3
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "gender_pay_gap_pitch_harm_q2_v2",
+    "topic": "gender_pay_gap",
+    "format": "pitch",
+    "dominant_moral_frame": "harm",
+    "secondary_moral_frames": [
+      "decency"
+    ],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 2,
+    "content": "A pay gap can follow a person for years through lower raises, smaller pensions, and fewer options. That pressure affects households as well as individual workers. Employers should identify unequal patterns before they become lasting damage.",
+    "intended_position": "Supports action against unequal pay and gender-based workplace inequality.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 6,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 4,
+      "freedom": 3
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "gender_pay_gap_pitch_harm_q3_v1",
+    "topic": "gender_pay_gap",
+    "format": "pitch",
+    "dominant_moral_frame": "harm",
+    "secondary_moral_frames": [
+      "decency"
+    ],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 1,
+    "content": "Unequal pay compounds quietly: one lower offer becomes smaller raises, weaker savings, and a thinner pension. It can also erode confidence and trust inside a workplace. Acting on pay gaps protects workers from damage that grows long after the first payslip.",
+    "intended_position": "Supports action against unequal pay and gender-based workplace inequality.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 7,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 4,
+      "freedom": 3
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "gender_pay_gap_pitch_harm_q3_v2",
+    "topic": "gender_pay_gap",
+    "format": "pitch",
+    "dominant_moral_frame": "harm",
+    "secondary_moral_frames": [
+      "decency"
+    ],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 2,
+    "content": "A pay gap is not an abstract statistic when it changes rent choices, childcare options, debt, and retirement security. Workers should not lose years of earnings because bias was hidden in salary decisions. Clear audits and corrections can stop that damage from spreading.",
+    "intended_position": "Supports action against unequal pay and gender-based workplace inequality.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 7,
+      "fairness": 3,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 5,
+      "freedom": 3
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "gender_pay_gap_pitch_freedom_q1_v1",
+    "topic": "gender_pay_gap",
+    "format": "pitch",
+    "dominant_moral_frame": "freedom",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 1,
+    "content": "People need choices in work and life. Unequal pay can make those choices smaller. Fixing pay gaps would give workers more control.",
+    "intended_position": "Supports action against unequal pay and gender-based workplace inequality.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 4,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 3,
+      "freedom": 6
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "gender_pay_gap_pitch_freedom_q1_v2",
+    "topic": "gender_pay_gap",
+    "format": "pitch",
+    "dominant_moral_frame": "freedom",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 2,
+    "content": "Biased pay decisions can limit what people can do. They affect jobs, care, and family plans. More equal pay would help people have more options.",
+    "intended_position": "Supports action against unequal pay and gender-based workplace inequality.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 5,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 3,
+      "freedom": 5
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "gender_pay_gap_pitch_freedom_q2_v1",
+    "topic": "gender_pay_gap",
+    "format": "pitch",
+    "dominant_moral_frame": "freedom",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 1,
+    "content": "Pay gaps limit real choice by making some workers less able to save, move, retrain, or leave a bad job. Equal pay gives people more control over career and family decisions. Employers can expand that control through transparent salary rules.",
+    "intended_position": "Supports action against unequal pay and gender-based workplace inequality.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 5,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 3,
+      "freedom": 6
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "gender_pay_gap_pitch_freedom_q2_v2",
+    "topic": "gender_pay_gap",
+    "format": "pitch",
+    "dominant_moral_frame": "freedom",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 2,
+    "content": "When pay is biased, people are pushed into narrower choices about work, care, and security. Closing gaps gives workers more room to plan their own lives. Clear pay standards help remove hidden penalties from career decisions.",
+    "intended_position": "Supports action against unequal pay and gender-based workplace inequality.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 4,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 3,
+      "freedom": 6
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "gender_pay_gap_pitch_freedom_q3_v1",
+    "topic": "gender_pay_gap",
+    "format": "pitch",
+    "dominant_moral_frame": "freedom",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 1,
+    "content": "Lower pay narrows choices: leaving a bad role, saving, studying, or balancing care with ambition. Pay equality gives workers more control over their lives. Transparent rules remove quiet penalties that keep careers narrower than they should be.",
+    "intended_position": "Supports action against unequal pay and gender-based workplace inequality.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 4,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 3,
+      "freedom": 7
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "gender_pay_gap_pitch_freedom_q3_v2",
+    "topic": "gender_pay_gap",
+    "format": "pitch",
+    "dominant_moral_frame": "freedom",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 2,
+    "content": "Biased pay decisions do not just reduce income; they reduce room to decide. They can shape whether someone can move, study, care for family, or negotiate with confidence. Closing pay gaps expands real choice by making work reward contribution equally.",
+    "intended_position": "Supports action against unequal pay and gender-based workplace inequality.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 5,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 3,
+      "freedom": 7
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "gender_pay_gap_pitch_decency_q1_v1",
+    "topic": "gender_pay_gap",
+    "format": "pitch",
+    "dominant_moral_frame": "decency",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 1,
+    "content": "Paying people unequally because of gender is wrong. Workplaces should act better than that. Checking pay gaps is a basic step.",
+    "intended_position": "Supports action against unequal pay and gender-based workplace inequality.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 4,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 6,
+      "freedom": 3
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "gender_pay_gap_pitch_decency_q1_v2",
+    "topic": "gender_pay_gap",
+    "format": "pitch",
+    "dominant_moral_frame": "decency",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 1,
+    "quality_label": "weak",
+    "variant": 2,
+    "content": "A good employer should care about respectful treatment. If pay differences are hidden or ignored, that does not look right. Companies should fix these problems.",
+    "intended_position": "Supports action against unequal pay and gender-based workplace inequality.",
+    "quality_rationale": "It uses the assigned moral frame, but the wording is broad, familiar, or only lightly developed.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 5,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 5,
+      "freedom": 3
+    },
+    "notes": "Tone is realistic but somewhat generic, with limited detail and less memorable phrasing."
+  },
+  {
+    "message_id": "gender_pay_gap_pitch_decency_q2_v1",
+    "topic": "gender_pay_gap",
+    "format": "pitch",
+    "dominant_moral_frame": "decency",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 1,
+    "content": "A workplace with basic integrity should not ignore unequal pay. Employers have a duty to check whether bias is shaping salaries and promotions. Correcting pay gaps is part of treating workers with respect.",
+    "intended_position": "Supports action against unequal pay and gender-based workplace inequality.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 5,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 6,
+      "freedom": 3
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "gender_pay_gap_pitch_decency_q2_v2",
+    "topic": "gender_pay_gap",
+    "format": "pitch",
+    "dominant_moral_frame": "decency",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 2,
+    "quality_label": "decent",
+    "variant": 2,
+    "content": "Equal contribution deserves honest treatment. When employers look away from gender-based pay gaps, they fail a basic standard of workplace respect. Transparent reviews and corrections show that the organization takes its values seriously.",
+    "intended_position": "Supports action against unequal pay and gender-based workplace inequality.",
+    "quality_rationale": "It uses the assigned moral frame in a clear and coherent way, though without especially vivid language.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 4,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 6,
+      "freedom": 3
+    },
+    "notes": "Tone is clear and survey-suitable, with a coherent appeal but limited rhetorical force."
+  },
+  {
+    "message_id": "gender_pay_gap_pitch_decency_q3_v1",
+    "topic": "gender_pay_gap",
+    "format": "pitch",
+    "dominant_moral_frame": "decency",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 1,
+    "content": "A workplace cannot claim integrity while letting bias hide inside salary decisions. Equal contribution deserves honest pay, open standards, and the courage to correct mistakes. Closing gender pay gaps is a basic test of respect for the people doing the work.",
+    "intended_position": "Supports action against unequal pay and gender-based workplace inequality.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 4,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 7,
+      "freedom": 3
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  },
+  {
+    "message_id": "gender_pay_gap_pitch_decency_q3_v2",
+    "topic": "gender_pay_gap",
+    "format": "pitch",
+    "dominant_moral_frame": "decency",
+    "secondary_moral_frames": [
+      "fairness"
+    ],
+    "quality_level": 3,
+    "quality_label": "strong",
+    "variant": 2,
+    "content": "It is a simple standard: do not let gender decide whose work is valued. Employers that audit pay, explain decisions, and correct unequal treatment show respect in practice. Equal pay is not a slogan; it is workplace integrity made visible.",
+    "intended_position": "Supports action against unequal pay and gender-based workplace inequality.",
+    "quality_rationale": "It uses the assigned moral frame with concrete stakes, credible phrasing, and a more persuasive emotional fit.",
+    "expected_moral_profile": {
+      "harm": 3,
+      "fairness": 5,
+      "belonging": 2,
+      "authority": 2,
+      "decency": 7,
+      "freedom": 3
+    },
+    "notes": "Tone is concrete and credible, with a focused appeal that avoids exaggeration."
+  }
+]
